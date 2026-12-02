@@ -28,7 +28,7 @@ deviation2 <- error2 * sqrt(band2_unweighted) # estimated sd, 25-34 age-band sd,
 w1 <- band1_weighted / n # 16-24 age band weighted proportion, 0.3859
 w2 <- band2_weighted / n # 25-34 age ban weighted proportion, 0.6140
 mean0 <- w1*mean1 + w2*mean2 # weighted average male height, 177.6385 cm
-deviation0 <- sqrt(w1*(deviation1^2 + mean1^2) + w2*(deviation2^2 + mean2^2) - mean0^2) # weighted sd, 9.2630 cm
+deviation0 <- sqrt(players_w1*(deviation1^2 + mean1^2) + players_w2*(deviation2^2 + mean2^2) - mean0^2) # weighted sd, 9.2630 cm
 
 # z-test
 se0 <- deviation0 / sqrt(n) # standard error of the mean under H0
