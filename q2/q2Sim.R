@@ -30,6 +30,16 @@ w2 <- band2_weighted / n # 25-34 age ban weighted proportion, 0.6140
 mean0 <- w1*mean1 + w2*mean2 # weighted average male height, 177.6385 cm
 deviation0 <- sqrt(w1*(deviation1^2 + mean1^2) + w2*(deviation2^2 + mean2^2) - mean0^2) # weighted sd, 9.2630 cm
 
+# z-test
+se0 <- deviation0 / sqrt(n) # standard error of the mean under H0
+z_score <- (players_mean0 - mean0) / se0 # observed statistic
+p_z <- 2 * (1 - pnorm(abs(z_score))) # two-tailed p-value
+ci <- c(players_mean0 - qnorm(0.975) * se0, players_mean0 + qnorm(0.975) * se0) # 95% confidence interval
+reject_z <- abs(z_score) > qnorm(0.975) # reject H0 if the absolute z-score is greater than the critical value
+print("z = ", round(z, 4), "  Analytic p-value: ", signif(p_z, 4))
+print("Confidence Interval: [", round(ci[1], 4), ",", round(ci[2], 4), "]")
+print("Reject H0 at 5% : ", reject_z)
+
 num_iters = 10^6 # number of test runs
 y_results <- numeric(num_iters) # 1,000,000 simulated sample means
 set.seed(24) # set seed for reproducibility
@@ -47,8 +57,12 @@ deviation <- abs(mean0 - players_mean0) # difference between population and foot
 low_extreme <- mean0 - deviation # lower bound, 172.5437 cm
 high_extreme <- mean0 + deviation # upper bound, 182.7334 cm
 extreme <- (y_results <= low_extreme) | (y_results >= high_extreme)
-p_value <- mean(extreme)
-print(p_value) # proportion of simulated means at least as extreme, 0
+n_extreme <- sum(extreme) # number of simulated means at least as extreme
+p_value <- (1 + n_extreme) / (1 + num_iters) # proportion of simulated means at least as extreme, can't be 0
+mc_se <- sqrt(p_value * (1-p_value) / num_iters) # Monte Carlo standard error of the simulated p-value
+print("Simulated p-value: ", p_value)
+print("Monte Carlo standard error: ", mc_se)
+
 
 png("q2Hist.png", width = 600, height = 400)
 h <- hist(y_results, breaks = 60, plot = FALSE) # create histogram object
@@ -60,5 +74,11 @@ plot(h, col = bar_colours, main = "Histogram of Y",
 # legend for colours
 legend("topleft", fill = c("red", "grey"), bty = "n",
        legend = c(paste0("Extreme (Y <= ", round(low_extreme, 2), " or Y >= ", round(high_extreme, 2), ")"), "Not extreme"))
+
+# normal QQ plot of player heights as a check of normality assumption
+png("q2QQ.png", width = 600, height = 400)
+qqnorm(c(players_band1$height_in_cm, players_band2$height_in_cm),
+       main = "Normal QQ plot of footballer heights", ylab = "Height (cm)")
+qqline(c(players_band1$height_in_cm, players_band2$height_in_cm), col = "red", lwd = 2)
 
 dev.off()
