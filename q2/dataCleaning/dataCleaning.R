@@ -1,5 +1,5 @@
 # read the players.csv.gz file
-players <- read.csv(gzfile("players.csv.gz"), stringsAsFactors = FALSE)
+players <- read.csv(gzfile("q2/dataCleaning/players.csv.gz"), stringsAsFactors = FALSE)
 
 nrow(players) # 50149 rows
 names(players) # 26 columns
@@ -28,10 +28,10 @@ UPPER <- 300
 final_data <- no_missing[no_missing$height >= LOWER & no_missing$height <= UPPER, ]
 
 keep <- c("player_id", "name", "height_in_cm", "date_of_birth",
-          "country_of_citizenship", "position", "sub_position", "last_season", "club_name")
+          "country_of_citizenship", "position", "sub_position", "last_season", "current_club_name")
 final_data <- final_data[, keep]
 
 nrow(final_data) # 698 rows
 
 #export to csv
-write.csv(final_data, "cleaned_players.csv", row.names = FALSE)
+write.csv(final_data, "q2/dataCleaning/cleaned_players.csv", row.names = FALSE)

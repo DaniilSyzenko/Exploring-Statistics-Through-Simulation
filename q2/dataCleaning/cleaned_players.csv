@@ -1,699 +1,699 @@
-"player_id","name","height_in_cm","date_of_birth","country_of_citizenship","position","sub_position","last_season"
-3333,"James Milner",175,"1986-01-04 00:00:00","England","Midfield","Central Midfield",2025
-12589,"Craig Gordon",193,"1982-12-31 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-29712,"John Ruddy",192,"1986-10-24 00:00:00","England","Goalkeeper","Goalkeeper",2025
-34130,"Tom Heaton",188,"1986-04-15 00:00:00","England","Goalkeeper","Goalkeeper",2025
-36709,"Brian Graham",188,"1987-11-23 00:00:00","Scotland","Attack","Centre-Forward",2025
-41131,"Trevor Carson",185,"1988-03-05 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025
-50057,"Aaron Ramsey",178,"1990-12-26 00:00:00","Wales","Midfield","Central Midfield",2025
-51452,"Joe Allen",170,"1990-03-14 00:00:00","Wales","Midfield","Central Midfield",2025
-51733,"Andrew Shinnie",181,"1989-07-17 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-52570,"Fraser Forster",201,"1988-03-17 00:00:00","England","Goalkeeper","Goalkeeper",2025
-55494,"Johnny Russell",178,"1990-04-08 00:00:00","Scotland","Attack","Right Winger",2025
-59543,"Andy Halliday",181,"1991-10-11 00:00:00","Scotland","Midfield","Defensive Midfield",2025
-61651,"Jordan Henderson",182,"1990-06-17 00:00:00","England","Midfield","Defensive Midfield",2025
-61697,"Wes Foderingham",185,"1991-01-14 00:00:00","England","Goalkeeper","Goalkeeper",2025
-61841,"Adam Smith",174,"1991-04-29 00:00:00","England","Defender","Right-Back",2025
-62094,"James Tavernier",182,"1991-10-31 00:00:00","England","Defender","Right-Back",2025
-63200,"Ashley Barnes",185,"1989-10-30 00:00:00","England","Attack","Centre-Forward",2025
-63223,"Josh Magennis",188,"1990-08-15 00:00:00","Northern Ireland","Attack","Centre-Forward",2025
-67063,"Danny Welbeck",185,"1990-11-26 00:00:00","England","Attack","Centre-Forward",2025
-73564,"Jason Steele",188,"1990-08-18 00:00:00","England","Goalkeeper","Goalkeeper",2025
-84992,"James Forrest",175,"1991-07-07 00:00:00","Scotland","Attack","Right Winger",2025
-85177,"Nathaniel Clyne",175,"1991-04-05 00:00:00","England","Defender","Right-Back",2025
-85627,"Scott Bain",183,"1991-11-22 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-91315,"Marley Watkins",178,"1990-10-17 00:00:00","Wales","Attack","Centre-Forward",2025
-91317,"Ashley Westwood",174,"1990-04-01 00:00:00","England","Midfield","Defensive Midfield",2025
-95424,"Kyle Walker",183,"1990-05-28 00:00:00","England","Defender","Right-Back",2025
-95810,"Kieran Trippier",173,"1990-09-19 00:00:00","England","Defender","Right-Back",2025
-95950,"Graeme Shinnie",173,"1991-08-04 00:00:00","Scotland","Midfield","Defensive Midfield",2025
-98067,"Zander Clark",191,"1992-06-26 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-99397,"Karl Darlow",190,"1990-10-08 00:00:00","Wales","Goalkeeper","Goalkeeper",2025
-103427,"Chris Smalling",194,"1989-11-22 00:00:00","England","Defender","Centre-Back",2025
-103819,"Danny Wilson",187,"1991-12-27 00:00:00","Scotland","Defender","Centre-Back",2025
-110864,"Sam Johnstone",193,"1993-03-25 00:00:00","England","Goalkeeper","Goalkeeper",2025
-111432,"Stevie May",178,"1992-11-03 00:00:00","Scotland","Attack","Centre-Forward",2025
-111830,"Jack Hamilton",190,"1994-03-22 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-116648,"Marcus Bettinelli",193,"1992-05-24 00:00:00","England","Goalkeeper","Goalkeeper",2025
-118534,"Michael Keane",188,"1993-01-11 00:00:00","England","Defender","Centre-Back",2025
-119569,"Clark Robertson",188,"1993-09-05 00:00:00","Scotland","Defender","Centre-Back",2025
-120070,"Paul McGinn",179,"1990-10-22 00:00:00","Scotland","Defender","Right-Back",2025
-120977,"Callum McGregor",178,"1993-06-14 00:00:00","Scotland","Midfield","Defensive Midfield",2025
-121254,"Adam Davies",185,"1992-07-17 00:00:00","Wales","Goalkeeper","Goalkeeper",2025
-121276,"Nathan Byrne",180,"1992-06-05 00:00:00","England","Defender","Right-Back",2025
-121385,"Grant Hanley",188,"1991-11-20 00:00:00","Scotland","Defender","Centre-Back",2025
-123275,"Tom Cairney",185,"1991-01-20 00:00:00","Scotland","Midfield","Central Midfield",2025
-123536,"Simon Moore",191,"1990-05-19 00:00:00","England","Goalkeeper","Goalkeeper",2025
-123682,"Callum Wilson",180,"1992-02-27 00:00:00","England","Attack","Centre-Forward",2025
-126600,"Kenny McLean",183,"1992-01-08 00:00:00","Scotland","Midfield","Central Midfield",2025
-128262,"Scott Wootton",188,"1991-09-12 00:00:00","England","Defender","Centre-Back",2025
-128899,"Jack Butland",196,"1993-03-10 00:00:00","England","Goalkeeper","Goalkeeper",2025
-130164,"Jordan Pickford",185,"1994-03-07 00:00:00","England","Goalkeeper","Goalkeeper",2025
-130765,"Stuart Armstrong",183,"1992-03-30 00:00:00","Scotland","Midfield","Central Midfield",2025
-130768,"Jonathan Bond",193,"1993-05-19 00:00:00","England","Goalkeeper","Goalkeeper",2025
-131978,"Ross Barkley",189,"1993-12-05 00:00:00","England","Midfield","Central Midfield",2025
-132098,"Harry Kane",188,"1993-07-28 00:00:00","England","Attack","Centre-Forward",2025
-132203,"Marcus Fraser",182,"1994-06-23 00:00:00","Scotland","Defender","Right-Back",2025
-132207,"Matty Kennedy",175,"1994-11-01 00:00:00","Northern Ireland","Attack","Left Winger",2025
-132209,"Liam Polworth",179,"1994-10-12 00:00:00","Scotland","Midfield","Central Midfield",2025
-134270,"Dan Burn",201,"1992-05-09 00:00:00","England","Defender","Centre-Back",2025
-134425,"Raheem Sterling",170,"1994-12-08 00:00:00","England","Attack","Right Winger",2025
-136401,"Daniel Bentley",193,"1993-07-13 00:00:00","England","Goalkeeper","Goalkeeper",2025
-141573,"George Saville",176,"1993-06-01 00:00:00","Northern Ireland","Midfield","Central Midfield",2025
-141660,"Jesse Lingard",174,"1992-12-15 00:00:00","England","Midfield","Attacking Midfield",2025
-142389,"Mark Gillespie",191,"1992-03-27 00:00:00","England","Goalkeeper","Goalkeeper",2025
-143424,"Alex Oxlade-Chamberlain",180,"1993-08-15 00:00:00","England","Midfield","Central Midfield",2025
-146795,"Ryan Fraser",163,"1994-02-24 00:00:00","Scotland","Attack","Left Winger",2025
-148153,"Lewis Dunk",192,"1991-11-21 00:00:00","England","Defender","Centre-Back",2025
-148215,"Nicky Devlin",183,"1993-10-17 00:00:00","Scotland","Defender","Right-Back",2025
-163738,"Moses Odubajo",177,"1993-07-28 00:00:00","England","Defender","Right-Back",2025
-165334,"Stuart Findlay",191,"1995-09-14 00:00:00","Scotland","Defender","Centre-Back",2025
-165345,"Craig Sibbald",170,"1995-05-18 00:00:00","Scotland","Midfield","Defensive Midfield",2025
-167268,"Paddy McNair",189,"1995-04-27 00:00:00","Northern Ireland","Defender","Centre-Back",2025
-169573,"Sam Nicholson",175,"1995-01-20 00:00:00","Scotland","Midfield","Left Midfield",2025
-173504,"James Tarkowski",185,"1992-11-19 00:00:00","England","Defender","Centre-Back",2025
-173580,"Ryan Edwards",195,"1993-10-07 00:00:00","England","Defender","Centre-Back",2025
-175722,"Eric Dier",191,"1994-01-15 00:00:00","England","Defender","Centre-Back",2025
-177130,"Simon Murray",182,"1992-03-15 00:00:00","Scotland","Attack","Centre-Forward",2025
-177550,"Rory McKenzie",176,"1993-10-07 00:00:00","Scotland","Attack","Right Winger",2025
-177907,"Harry Maguire",194,"1993-03-05 00:00:00","England","Defender","Centre-Back",2025
-181579,"James Ward-Prowse",177,"1994-11-01 00:00:00","England","Midfield","Central Midfield",2025
-182614,"Scott Pittman",173,"1992-07-09 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-183288,"Luke Shaw",178,"1995-07-12 00:00:00","England","Defender","Left-Back",2025
-183293,"Joe Rothwell",185,"1995-01-11 00:00:00","England","Midfield","Central Midfield",2025
-183298,"Chris Long",179,"1995-02-25 00:00:00","England","Attack","Centre-Forward",2025
-183318,"Jamaal Lascelles",188,"1993-11-11 00:00:00","England","Defender","Centre-Back",2025
-184398,"Stephen Kingsley",178,"1994-07-23 00:00:00","Scotland","Defender","Left-Back",2025
-185342,"Joe Newell",180,"1993-03-15 00:00:00","England","Midfield","Central Midfield",2025
-186337,"Stephen O'Donnell",184,"1992-05-11 00:00:00","Scotland","Defender","Right-Back",2025
-186590,"John Stones",188,"1994-05-28 00:00:00","England","Defender","Centre-Back",2025
-188077,"Ryan Christie",178,"1995-02-22 00:00:00","Scotland","Midfield","Central Midfield",2025
-192080,"Nick Pope",198,"1992-04-19 00:00:00","England","Goalkeeper","Goalkeeper",2025
-192765,"Ben Davies",181,"1993-04-24 00:00:00","Wales","Defender","Centre-Back",2025
-193081,"Ryan Gauld",169,"1995-12-16 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-193116,"John McGinn",178,"1994-10-18 00:00:00","Scotland","Midfield","Central Midfield",2025
-193861,"Ryan Fulton",191,"1996-05-23 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-193881,"Jordan McGhee",183,"1996-07-24 00:00:00","Scotland","Defender","Centre-Back",2025
-193885,"Robbie Muirhead",191,"1996-03-08 00:00:00","Scotland","Attack","Centre-Forward",2025
-194386,"Alex Cairns",183,"1993-01-04 00:00:00","England","Goalkeeper","Goalkeeper",2025
-196229,"Coll Donaldson",188,"1995-04-09 00:00:00","Scotland","Defender","Centre-Back",2025
-196722,"Remi Matthews",183,"1994-02-10 00:00:00","England","Goalkeeper","Goalkeeper",2025
-197830,"Josh Sheehan",172,"1995-03-30 00:00:00","Wales","Midfield","Central Midfield",2025
-197838,"Jamie Vardy",179,"1987-01-11 00:00:00","England","Attack","Centre-Forward",2025
-198516,"Harry Toffolo",183,"1995-08-19 00:00:00","England","Defender","Left-Back",2025
-199527,"Jacob Murphy",179,"1995-02-24 00:00:00","England","Attack","Right Winger",2025
-201574,"Angus Gunn",196,"1996-01-22 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-202883,"Paul Digby",193,"1995-02-02 00:00:00","England","Midfield","Defensive Midfield",2025
-202886,"Ruben Loftus-Cheek",191,"1996-01-23 00:00:00","England","Midfield","Central Midfield",2025
-203026,"Danny Ward",191,"1993-06-22 00:00:00","Wales","Goalkeeper","Goalkeeper",2025
-203460,"Jack Grealish",180,"1995-09-10 00:00:00","England","Attack","Left Winger",2025
-207014,"Will Hughes",185,"1995-04-17 00:00:00","England","Midfield","Central Midfield",2025
-208772,"Liam Kelly",184,"1996-01-23 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-208934,"Barrie McKay",175,"1994-12-30 00:00:00","Scotland","Attack","Left Winger",2025
-209212,"Solly March",180,"1994-07-20 00:00:00","England","Attack","Right Winger",2025
-211121,"Liam Donnelly",181,"1996-03-07 00:00:00","Northern Ireland","Midfield","Defensive Midfield",2025
-212847,"Adam Webster",190,"1995-01-04 00:00:00","England","Defender","Centre-Back",2025
-214666,"Connor Roberts",175,"1995-09-23 00:00:00","Wales","Defender","Right-Back",2025
-215810,"Tom King",194,"1995-03-09 00:00:00","Wales","Goalkeeper","Goalkeeper",2025
-223971,"Gary Oliver",178,"1995-07-14 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-225236,"Danny Armstrong",175,"1997-10-11 00:00:00","Scotland","Attack","Right Winger",2025
-225452,"Patrick Roberts",167,"1997-02-05 00:00:00","England","Attack","Right Winger",2025
-225744,"Lawrence Shankland",185,"1995-08-10 00:00:00","Scotland","Attack","Centre-Forward",2025
-226049,"Freddie Woodman",188,"1997-03-04 00:00:00","England","Goalkeeper","Goalkeeper",2025
-226958,"Gboly Ariyibi",185,"1995-01-18 00:00:00","England","Attack","Left Winger",2025
-226973,"Harrison Reed",181,"1995-01-27 00:00:00","England","Midfield","Central Midfield",2025
-229970,"Tom Lawrence",175,"1994-01-13 00:00:00","Wales","Midfield","Attacking Midfield",2025
-234803,"Andrew Robertson",178,"1994-03-11 00:00:00","Scotland","Defender","Left-Back",2025
-235767,"John Souttar",186,"1996-09-25 00:00:00","Scotland","Defender","Centre-Back",2025
-235780,"Mark O'Hara",191,"1995-12-12 00:00:00","Scotland","Midfield","Defensive Midfield",2025
-236953,"Sam Byram",183,"1993-09-16 00:00:00","England","Defender","Left-Back",2025
-238029,"Liam Gordon",191,"1996-01-26 00:00:00","Scotland","Defender","Centre-Back",2025
-238468,"Drey Wright",175,"1995-04-30 00:00:00","England","Midfield","Right Midfield",2025
-238479,"Dave Richards",186,"1993-12-31 00:00:00","Wales","Goalkeeper","Goalkeeper",2025
-238585,"Declan John",178,"1995-06-30 00:00:00","Wales","Defender","Left-Back",2025
-244221,"Christian Burgess",196,"1991-10-07 00:00:00","England","Defender","Centre-Back",2025
-244256,"Greg Kiltie",173,"1997-01-18 00:00:00","Scotland","Attack","Left Winger",2025
-244260,"Robby McCrorie",188,"1998-03-18 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-244261,"Calvin Miller",182,"1998-01-09 00:00:00","Scotland","Midfield","Left Midfield",2025
-244263,"Aidan Nesbitt",174,"1997-02-05 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-246351,"Zach Clough",170,"1995-03-08 00:00:00","England","Attack","Right Winger",2025
-249089,"Lewis Cook",175,"1997-02-03 00:00:00","England","Midfield","Central Midfield",2025
-250426,"Adam Armstrong",173,"1997-02-10 00:00:00","England","Attack","Centre-Forward",2025
-250478,"Matt Targett",183,"1995-09-18 00:00:00","England","Defender","Left-Back",2025
-250840,"Jamie Reid",181,"1994-07-15 00:00:00","Northern Ireland","Attack","Centre-Forward",2025
-251587,"Blair Spittal",183,"1995-12-19 00:00:00","Scotland","Midfield","Central Midfield",2025
-251664,"Ivan Toney",185,"1996-03-16 00:00:00","England","Attack","Centre-Forward",2025
-253341,"Rob Holding",189,"1995-09-20 00:00:00","England","Defender","Centre-Back",2025
-253677,"Tyrone Mings",196,"1993-03-13 00:00:00","England","Defender","Centre-Back",2025
-253817,"Craig Halkett",183,"1995-05-29 00:00:00","Scotland","Defender","Centre-Back",2025
-255906,"Scott McKenna",189,"1996-11-12 00:00:00","Scotland","Defender","Centre-Back",2025
-256178,"Joe Gomez",188,"1997-05-23 00:00:00","England","Defender","Centre-Back",2025
-256773,"Dan Barlaser",184,"1997-01-18 00:00:00","England","Midfield","Defensive Midfield",2025
-258878,"Tosin Adarabioyo",197,"1997-09-24 00:00:00","England","Defender","Centre-Back",2025
-258883,"Jonjoe Kenny",176,"1997-03-15 00:00:00","England","Defender","Right-Back",2025
-258889,"Dominic Solanke",186,"1997-09-14 00:00:00","England","Attack","Centre-Forward",2025
-258912,"Luke Amos",179,"1997-02-23 00:00:00","England","Midfield","Central Midfield",2025
-258915,"Jay Dasilva",170,"1998-04-22 00:00:00","Wales","Defender","Left-Back",2025
-258916,"Kieran Dowell",183,"1997-10-10 00:00:00","England","Midfield","Attacking Midfield",2025
-258919,"Dean Henderson",188,"1997-03-12 00:00:00","England","Goalkeeper","Goalkeeper",2025
-258923,"Marcus Rashford",185,"1997-10-31 00:00:00","England","Attack","Left Winger",2025
-260100,"Conor McMenamin",183,"1995-08-24 00:00:00","Northern Ireland","Attack","Left Winger",2025
-268119,"Scott Tanser",182,"1994-10-23 00:00:00","England","Defender","Left-Back",2025
-270596,"Cammy Kerr",180,"1995-09-10 00:00:00","Scotland","Defender","Right-Back",2025
-272539,"David Bates",193,"1996-10-05 00:00:00","Scotland","Defender","Centre-Back",2025
-275590,"Kieffer Moore",196,"1992-08-08 00:00:00","Wales","Attack","Centre-Forward",2025
-276764,"Alan Forrest",175,"1996-09-09 00:00:00","Scotland","Attack","Left Winger",2025
-276914,"Scott Wright",176,"1997-08-08 00:00:00","Scotland","Attack","Right Winger",2025
-277033,"David Brooks",173,"1997-07-08 00:00:00","Wales","Attack","Right Winger",2025
-277782,"Chris Cadden",183,"1996-09-19 00:00:00","Scotland","Defender","Right-Back",2025
-279455,"Harry Wilson",173,"1997-03-22 00:00:00","Wales","Attack","Right Winger",2025
-279471,"Sam Hart",183,"1996-09-10 00:00:00","England","Defender","Left-Back",2025
-282240,"Brad Halliday",180,"1995-07-10 00:00:00","England","Defender","Right-Back",2025
-282939,"Luke O'Nien",174,"1994-11-21 00:00:00","England","Defender","Centre-Back",2025
-284320,"Dion Charles",178,"1995-10-07 00:00:00","Northern Ireland","Attack","Centre-Forward",2025
-285283,"Ross Doohan",186,"1998-03-29 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-285845,"Ainsley Maitland-Niles",180,"1997-08-29 00:00:00","England","Defender","Right-Back",2025
-286263,"Jamie Sneddon",185,"1997-09-06 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-287051,"Alex Iacovitti",193,"1997-09-02 00:00:00","Scotland","Defender","Centre-Back",2025
-287167,"Joe Lolley",179,"1992-08-25 00:00:00","England","Attack","Right Winger",2025
-288948,"Aston Oxborough",196,"1998-05-09 00:00:00","England","Goalkeeper","Goalkeeper",2025
-290801,"Jamie McCart",186,"1997-06-20 00:00:00","Scotland","Defender","Centre-Back",2025
-291177,"Nicky Cadden",178,"1996-09-19 00:00:00","Scotland","Midfield","Left Midfield",2025
-291359,"Tom Lang",186,"1997-06-12 00:00:00","Scotland","Defender","Centre-Back",2025
-293569,"Josh Brownhill",179,"1995-12-19 00:00:00","England","Midfield","Central Midfield",2025
-294057,"James Maddison",175,"1996-11-23 00:00:00","England","Midfield","Attacking Midfield",2025
-296978,"Liam Cullen",178,"1999-04-23 00:00:00","Wales","Midfield","Attacking Midfield",2025
-297212,"Joe Rodon",193,"1997-10-22 00:00:00","Wales","Defender","Centre-Back",2025
-299471,"Ryan Johnson",188,"1996-10-02 00:00:00","Northern Ireland","Defender","Centre-Back",2025
-300716,"Kieran Tierney",180,"1997-06-05 00:00:00","Scotland","Defender","Left-Back",2025
-303254,"Fikayo Tomori",185,"1997-12-19 00:00:00","England","Defender","Centre-Back",2025
-306024,"Dominic Calvert-Lewin",189,"1997-03-16 00:00:00","England","Attack","Centre-Forward",2025
-307094,"Frankie Kent",188,"1995-11-21 00:00:00","England","Defender","Centre-Back",2025
-309841,"Andre Green",180,"1998-07-26 00:00:00","England","Attack","Left Winger",2025
-311351,"Lewis Morgan",178,"1996-09-30 00:00:00","Scotland","Attack","Left Winger",2025
-314241,"Josh Laurent",188,"1995-05-06 00:00:00","England","Midfield","Central Midfield",2025
-314353,"Trent Alexander-Arnold",180,"1998-10-07 00:00:00","England","Defender","Right-Back",2025
-314367,"Marcus Edwards",168,"1998-12-03 00:00:00","England","Attack","Right Winger",2025
-314875,"Jarrod Bowen",176,"1996-12-20 00:00:00","England","Attack","Right Winger",2025
-315969,"Scott McTominay",193,"1996-12-08 00:00:00","Scotland","Midfield","Central Midfield",2025
-316125,"Ben Chilwell",180,"1996-12-21 00:00:00","England","Defender","Left-Back",2025
-319301,"Daniel James",171,"1997-11-10 00:00:00","Wales","Attack","Right Winger",2025
-321169,"Jordan Thompson",180,"1997-01-03 00:00:00","Northern Ireland","Midfield","Central Midfield",2025
-322770,"Conor Hazard",198,"1998-03-05 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025
-324152,"Joel Nouble",193,"1996-01-19 00:00:00","England","Attack","Centre-Forward",2025
-324358,"Ollie Watkins",180,"1995-12-30 00:00:00","England","Attack","Centre-Forward",2025
-328429,"Liam Henderson",191,"1996-08-23 00:00:00","Scotland","Defender","Centre-Back",2025
-331726,"Tammy Abraham",194,"1997-10-02 00:00:00","England","Attack","Centre-Forward",2025
-332340,"Yan Dhanda",173,"1998-12-14 00:00:00","England","Midfield","Attacking Midfield",2025
-332342,"Callum Slattery",180,"1999-02-08 00:00:00","England","Midfield","Central Midfield",2025
-334816,"Brad Lyons",176,"1997-05-26 00:00:00","Northern Ireland","Midfield","Central Midfield",2025
-335721,"Ben White",186,"1997-10-08 00:00:00","England","Defender","Right-Back",2025
-337284,"Ovie Ejaria",188,"1997-11-18 00:00:00","England","Attack","Left Winger",2025
-337290,"Shamal George",198,"1998-01-06 00:00:00","England","Goalkeeper","Goalkeeper",2025
-339235,"Tom McIntyre",185,"1998-11-06 00:00:00","Scotland","Defender","Centre-Back",2025
-340321,"Josh Dasilva",184,"1998-10-23 00:00:00","England","Midfield","Central Midfield",2025
-340324,"Eddie Nketiah",175,"1999-05-30 00:00:00","England","Attack","Centre-Forward",2025
-340325,"Reiss Nelson",175,"1999-12-10 00:00:00","England","Attack","Left Winger",2025
-340329,"Joe Willock",186,"1999-08-20 00:00:00","England","Midfield","Central Midfield",2025
-341051,"Kyle Walker-Peters",173,"1997-04-13 00:00:00","England","Defender","Right-Back",2025
-341317,"Oliver Burke",188,"1997-04-07 00:00:00","Scotland","Attack","Centre-Forward",2025
-343475,"Ben Godfrey",184,"1998-01-15 00:00:00","England","Defender","Centre-Back",2025
-344009,"Nathan Broadhead",178,"1998-04-05 00:00:00","Wales","Attack","Left Winger",2025
-344012,"Mark Harris",182,"1998-12-29 00:00:00","Wales","Attack","Centre-Forward",2025
-344584,"Connor McLennan",181,"1999-10-05 00:00:00","Scotland","Attack","Right Winger",2025
-345759,"Zak Rudden",187,"2000-02-06 00:00:00","Scotland","Attack","Centre-Forward",2025
-346018,"Jamal Lewis",178,"1998-01-25 00:00:00","Northern Ireland","Defender","Left-Back",2025
-346314,"Trevoh Chalobah",192,"1999-07-05 00:00:00","England","Defender","Centre-Back",2025
-346315,"Dujon Sterling",186,"1999-10-24 00:00:00","England","Defender","Right-Back",2025
-346467,"Andre Dozzell",178,"1999-05-02 00:00:00","England","Midfield","Central Midfield",2025
-346482,"Dan Nlundulu",185,"1999-02-05 00:00:00","England","Attack","Centre-Forward",2025
-346483,"Mason Mount",181,"1999-01-10 00:00:00","England","Midfield","Attacking Midfield",2025
-346707,"Sean Longstaff",187,"1997-10-30 00:00:00","England","Midfield","Central Midfield",2025
-346779,"Ché Adams",175,"1996-07-13 00:00:00","Scotland","Attack","Centre-Forward",2025
-347138,"Lyndon Dykes",188,"1995-10-07 00:00:00","Scotland","Attack","Centre-Forward",2025
-347619,"Allan Campbell",174,"1998-07-04 00:00:00","Scotland","Midfield","Central Midfield",2025
-351691,"Sam Cosgrove",194,"1996-12-02 00:00:00","England","Attack","Centre-Forward",2025
-351749,"Kalvin Phillips",179,"1995-12-02 00:00:00","England","Midfield","Defensive Midfield",2025
-357662,"Declan Rice",188,"1999-01-14 00:00:00","England","Midfield","Central Midfield",2025
-360661,"Kevin Nisbet",180,"1997-03-08 00:00:00","Scotland","Attack","Centre-Forward",2025
-362562,"Greg Taylor",171,"1997-11-05 00:00:00","Scotland","Defender","Left-Back",2025
-363223,"Jack Hendry",192,"1995-05-07 00:00:00","Scotland","Defender","Centre-Back",2025
-363227,"James Penrice",181,"1998-12-22 00:00:00","Scotland","Defender","Left-Back",2025
-369523,"Kieran Wright",189,"1999-04-01 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-374984,"Sean Mackie",183,"1998-11-04 00:00:00","Scotland","Defender","Left-Back",2025
-382096,"Bruce Anderson",173,"1998-09-23 00:00:00","Scotland","Attack","Centre-Forward",2025
-387579,"Scott Tiffoney",176,"1998-08-26 00:00:00","Scotland","Attack","Left Winger",2025
-388171,"Anthony Ralston",178,"1998-11-16 00:00:00","Scotland","Defender","Right-Back",2025
-390156,"Callum Hendry",176,"1997-12-08 00:00:00","Scotland","Attack","Centre-Forward",2025
-392757,"Marc Guéhi",182,"2000-07-13 00:00:00","England","Defender","Centre-Back",2025
-392765,"Emile Smith Rowe",182,"2000-07-28 00:00:00","England","Midfield","Attacking Midfield",2025
-392768,"Callum Hudson-Odoi",178,"2000-11-07 00:00:00","England","Attack","Left Winger",2025
-392770,"Angel Gomes",168,"2000-08-31 00:00:00","England","Midfield","Attacking Midfield",2025
-392771,"Ethan Ampadu",182,"2000-09-14 00:00:00","Wales","Midfield","Defensive Midfield",2025
-392775,"Ryan Sessegnon",178,"2000-05-18 00:00:00","England","Defender","Left-Back",2025
-392777,"Jonathan Panzo",188,"2000-10-25 00:00:00","England","Defender","Centre-Back",2025
-396286,"Ethan Hamilton",187,"1998-10-18 00:00:00","Scotland","Midfield","Central Midfield",2025
-396540,"Finlay Robertson",171,"2002-11-12 00:00:00","Scotland","Midfield","Central Midfield",2025
-398063,"Luke Southwood",185,"1997-12-06 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025
-398065,"Harvey Barnes",182,"1997-12-09 00:00:00","England","Attack","Left Winger",2025
-398402,"Sam Surridge",190,"1998-07-28 00:00:00","England","Attack","Centre-Forward",2025
-399258,"Kyle Magennis",181,"1998-08-26 00:00:00","Scotland","Midfield","Central Midfield",2025
-399434,"Marcus Tavernier",178,"1999-03-22 00:00:00","England","Midfield","Attacking Midfield",2025
-401046,"Ross MacIver",189,"1999-02-28 00:00:00","Scotland","Attack","Centre-Forward",2025
-401173,"Jadon Sancho",180,"2000-03-25 00:00:00","England","Attack","Left Winger",2025
-403564,"Jon McCracken",190,"2000-05-24 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-403566,"Ryan Mullen",188,"2001-05-18 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-403568,"Stephen Welsh",189,"2000-01-19 00:00:00","Scotland","Defender","Centre-Back",2025
-403569,"Lewis Mayo",188,"2000-03-19 00:00:00","Scotland","Defender","Centre-Back",2025
-403574,"Elliot Watt",180,"2000-03-11 00:00:00","Scotland","Midfield","Defensive Midfield",2025
-404384,"Rabbi Matondo",175,"2000-09-09 00:00:00","Wales","Attack","Left Winger",2025
-406635,"Phil Foden",171,"2000-05-28 00:00:00","England","Midfield","Attacking Midfield",2025
-406694,"Jamie Brandon",173,"1998-02-05 00:00:00","Scotland","Defender","Right-Back",2025
-408872,"Paul Smyth",175,"1997-09-10 00:00:00","Northern Ireland","Attack","Right Winger",2025
-410436,"Bailey Peacock-Farrell",194,"1996-10-29 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025
-411267,"Harry Milne",183,"1996-10-29 00:00:00","Scotland","Defender","Left-Back",2025
-412607,"Eoin Toal",191,"1999-02-15 00:00:00","Northern Ireland","Defender","Centre-Back",2025
-412660,"Keinan Davis",189,"1998-02-13 00:00:00","England","Attack","Centre-Forward",2025
-412741,"Ross Sinclair",197,"2001-05-07 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-413220,"James Justin",183,"1998-02-23 00:00:00","England","Defender","Right-Back",2025
-413403,"Ezri Konsa",180,"1997-10-23 00:00:00","England","Defender","Centre-Back",2025
-415970,"Joe Worrall",190,"1997-01-10 00:00:00","England","Defender","Centre-Back",2025
-417346,"Jack Harrison",175,"1996-11-20 00:00:00","England","Attack","Left Winger",2025
-420808,"George Hirst",191,"1999-02-15 00:00:00","Scotland","Attack","Centre-Forward",2025
-423744,"Billy Gilmour",170,"2001-06-11 00:00:00","Scotland","Midfield","Defensive Midfield",2025
-423750,"Nicky Hogarth",182,"2001-07-04 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-423752,"Robbie Deas",188,"2000-02-27 00:00:00","Scotland","Defender","Centre-Back",2025
-424015,"Nathan Patterson",183,"2001-10-16 00:00:00","Scotland","Defender","Right-Back",2025
-424019,"Danny Finlayson",191,"2001-01-19 00:00:00","Northern Ireland","Defender","Right-Back",2025
-424881,"Omar Richards",174,"1998-02-15 00:00:00","England","Defender","Left-Back",2025
-425902,"Ryan Yates",190,"1997-11-21 00:00:00","England","Midfield","Central Midfield",2025
-426414,"Tom Lowery",168,"1997-12-31 00:00:00","England","Midfield","Central Midfield",2025
-427568,"Aaron Ramsdale",190,"1998-05-14 00:00:00","England","Goalkeeper","Goalkeeper",2025
-428016,"Brandon Austin",188,"1999-01-08 00:00:00","England","Goalkeeper","Goalkeeper",2025
-428563,"Lewis Ferguson",181,"1999-08-24 00:00:00","Scotland","Midfield","Central Midfield",2025
-429014,"Morgan Gibbs-White",171,"2000-01-27 00:00:00","England","Midfield","Attacking Midfield",2025
-429309,"Jordan Holsgrove",180,"1999-09-10 00:00:00","Scotland","Midfield","Defensive Midfield",2025
-430310,"Andrew Irving",190,"2000-05-13 00:00:00","Scotland","Midfield","Central Midfield",2025
-431422,"Nathan Trott",188,"1998-11-21 00:00:00","England","Goalkeeper","Goalkeeper",2025
-433177,"Bukayo Saka",178,"2001-09-05 00:00:00","England","Attack","Right Winger",2025
-433181,"Tino Anjorin",186,"2001-11-23 00:00:00","England","Midfield","Central Midfield",2025
-433183,"Tommy Doyle",172,"2001-10-17 00:00:00","England","Midfield","Central Midfield",2025
-433188,"Curtis Jones",185,"2001-01-30 00:00:00","England","Midfield","Central Midfield",2025
-433991,"Ethan Galbraith",175,"2001-05-11 00:00:00","Northern Ireland","Midfield","Central Midfield",2025
-434981,"Toyosi Olusanya",181,"1997-10-14 00:00:00","England","Attack","Centre-Forward",2025
-436034,"Ronan Hale",176,"1998-09-08 00:00:00","Northern Ireland","Attack","Centre-Forward",2025
-438086,"Caolan Boyd-Munce",183,"2000-01-26 00:00:00","Northern Ireland","Midfield","Central Midfield",2025
-443726,"James Scott",189,"2000-08-30 00:00:00","Scotland","Attack","Centre-Forward",2025
-446093,"Ryan Porteous",188,"1999-03-25 00:00:00","Scotland","Defender","Centre-Back",2025
-446712,"Lewis Smith",176,"2000-03-16 00:00:00","Scotland","Midfield","Right Midfield",2025
-450714,"Ali McCann",176,"1999-12-04 00:00:00","Northern Ireland","Midfield","Central Midfield",2025
-450958,"Ross Sykes",200,"1999-03-26 00:00:00","England","Defender","Centre-Back",2025
-452707,"Jordan Smith",183,"1994-12-08 00:00:00","England","Goalkeeper","Goalkeeper",2025
-456292,"Ellery Balcombe",190,"1999-10-15 00:00:00","England","Goalkeeper","Goalkeeper",2025
-457341,"Derry Murkin",183,"1999-07-27 00:00:00","England","Defender","Left-Back",2025
-463751,"Marc Leonard",180,"2001-12-19 00:00:00","Scotland","Midfield","Central Midfield",2025
-465717,"Jayden Bogle",178,"2000-07-27 00:00:00","England","Defender","Right-Back",2025
-468264,"Luke McCowan",177,"1997-12-09 00:00:00","Scotland","Midfield","Central Midfield",2025
-470606,"Leighton Clarkson",175,"2001-10-19 00:00:00","England","Midfield","Central Midfield",2025
-470607,"Brennan Johnson",186,"2001-05-23 00:00:00","Wales","Attack","Right Winger",2025
-471004,"Luis Binks",190,"2001-09-02 00:00:00","England","Defender","Centre-Back",2025
-471368,"Alfie McCalmont",175,"2000-03-25 00:00:00","Northern Ireland","Midfield","Central Midfield",2025
-471690,"Max Aarons",177,"2000-01-04 00:00:00","England","Defender","Right-Back",2025
-472423,"Reece James",180,"1999-12-08 00:00:00","England","Defender","Right-Back",2025
-475188,"Kiernan Dewsbury-Hall",176,"1998-09-06 00:00:00","England","Midfield","Central Midfield",2025
-475416,"Sorba Thomas",185,"1999-01-25 00:00:00","Wales","Attack","Left Winger",2025
-475946,"Anthony Patterson",189,"2000-05-10 00:00:00","England","Goalkeeper","Goalkeeper",2025
-479999,"Eberechi Eze",178,"1998-06-29 00:00:00","England","Midfield","Attacking Midfield",2025
-480116,"Lloyd Kelly",189,"1998-10-06 00:00:00","England","Defender","Centre-Back",2025
-480987,"Chris Mepham",190,"1997-11-05 00:00:00","Wales","Defender","Centre-Back",2025
-482802,"Josh Campbell",182,"2000-05-06 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-483348,"Djed Spence",184,"2000-08-09 00:00:00","England","Defender","Left-Back",2025
-484387,"Matty Longstaff",171,"2000-03-21 00:00:00","England","Midfield","Central Midfield",2025
-487850,"Oladapo Afolayan",180,"1997-09-11 00:00:00","England","Attack","Right Winger",2025
-488362,"Conor Gallagher",182,"2000-02-06 00:00:00","England","Midfield","Central Midfield",2025
-490362,"Jack Elliott",195,"1995-08-25 00:00:00","England","Defender","Centre-Back",2025
-491738,"Osaze Urhoghide",188,"2000-07-04 00:00:00","England","Defender","Centre-Back",2025
-496652,"Dylan Levitt",180,"2000-11-17 00:00:00","Wales","Midfield","Central Midfield",2025
-496659,"Ben Cabango",186,"2000-05-30 00:00:00","Wales","Defender","Centre-Back",2025
-503679,"Rhys Williams",195,"2001-02-03 00:00:00","England","Defender","Centre-Back",2025
-503680,"Neco Williams",183,"2001-04-13 00:00:00","Wales","Defender","Left-Back",2025
-503686,"Dan Ballard",187,"1999-09-22 00:00:00","Northern Ireland","Defender","Centre-Back",2025
-503688,"Dominic Thompson",183,"2000-07-26 00:00:00","England","Defender","Left-Back",2025
-503733,"Anthony Gordon",183,"2001-02-24 00:00:00","England","Attack","Left Winger",2025
-503743,"Morgan Rogers",187,"2002-07-26 00:00:00","England","Midfield","Attacking Midfield",2025
-503749,"Jacob Ramsey",180,"2001-05-28 00:00:00","England","Midfield","Central Midfield",2025
-503765,"James Hillson",187,"2001-01-14 00:00:00","England","Goalkeeper","Goalkeeper",2025
-503768,"Tyreece John-Jules",183,"2001-02-14 00:00:00","England","Attack","Centre-Forward",2025
-503781,"John Buckley",173,"1999-10-13 00:00:00","England","Midfield","Central Midfield",2025
-503981,"Tino Livramento",182,"2002-11-12 00:00:00","England","Defender","Right-Back",2025
-503987,"Noni Madueke",182,"2002-03-10 00:00:00","England","Attack","Right Winger",2025
-503988,"Alex Mighten",171,"2002-04-11 00:00:00","England","Attack","Left Winger",2025
-504386,"Emmanuel Longelo",184,"2000-12-27 00:00:00","England","Defender","Left-Back",2025
-504518,"Kofi Balmer",186,"2000-09-19 00:00:00","Northern Ireland","Defender","Centre-Back",2025
-505219,"James Garner",182,"2001-03-13 00:00:00","England","Midfield","Defensive Midfield",2025
-511552,"Ryan Astley",184,"2001-10-04 00:00:00","Wales","Defender","Centre-Back",2025
-512995,"Ethan Ross",173,"2001-08-15 00:00:00","Scotland","Midfield","Left Midfield",2025
-515544,"Trai Hume",180,"2002-03-18 00:00:00","Northern Ireland","Defender","Right-Back",2025
-525247,"Maximilian Kilman",194,"1997-05-23 00:00:00","England","Defender","Centre-Back",2025
-527858,"Leon McCann",171,"2000-03-16 00:00:00","Scotland","Defender","Left-Back",2025
-530736,"Keyendrah Simmonds",180,"2001-05-31 00:00:00","England","Attack","Centre-Forward",2025
-531031,"Brad Spencer",173,"1996-05-16 00:00:00","Scotland","Midfield","Defensive Midfield",2025
-532178,"Sam Greenwood",180,"2002-01-26 00:00:00","England","Midfield","Attacking Midfield",2025
-532826,"Mason Greenwood",181,"2001-10-01 00:00:00","England","Attack","Right Winger",2025
-539287,"Callum Timmins",182,"1999-12-23 00:00:00","England","Midfield","Central Midfield",2025
-543164,"Rhys Norrington-Davies",181,"1999-04-22 00:00:00","Wales","Defender","Left-Back",2025
-547039,"Isaak Davies",175,"2001-09-25 00:00:00","Wales","Attack","Left Winger",2025
-559130,"Harrison Ashby",179,"2001-11-14 00:00:00","Scotland","Defender","Right-Back",2025
-559801,"Niall Huggins",173,"2000-12-18 00:00:00","Wales","Defender","Right-Back",2025
-559806,"Ryan Edmondson",188,"2001-05-20 00:00:00","England","Attack","Centre-Forward",2025
-565675,"Jayden Richardson",184,"2000-09-04 00:00:00","England","Defender","Right-Back",2025
-565822,"Harvey Elliott",170,"2003-04-04 00:00:00","England","Midfield","Attacking Midfield",2025
-565846,"Imari Samuels",187,"2003-02-05 00:00:00","England","Defender","Left-Back",2025
-566677,"Nelson Abbey",187,"2003-08-28 00:00:00","England","Defender","Centre-Back",2025
-566799,"James Trafford",192,"2002-10-10 00:00:00","England","Goalkeeper","Goalkeeper",2025
-567114,"Liam Morrison",183,"2003-04-07 00:00:00","Scotland","Defender","Centre-Back",2025
-567115,"Andy Winter",170,"2002-03-10 00:00:00","Scotland","Attack","Centre-Forward",2025
-567117,"Reece McAlear",189,"2002-02-12 00:00:00","Scotland","Midfield","Central Midfield",2025
-567129,"Josh Doig",189,"2002-05-18 00:00:00","Scotland","Defender","Left-Back",2025
-567148,"Harry Stone",191,"2002-04-20 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-567151,"Connor Barron",175,"2002-08-29 00:00:00","Scotland","Midfield","Defensive Midfield",2025
-567576,"Elliot Anderson",179,"2002-11-06 00:00:00","England","Midfield","Central Midfield",2025
-568177,"Cole Palmer",185,"2002-05-06 00:00:00","England","Midfield","Attacking Midfield",2025
-570336,"Dan Neil",185,"2001-12-13 00:00:00","England","Midfield","Central Midfield",2025
-570768,"Marvin Ekpiteta",193,"1995-08-26 00:00:00","England","Defender","Centre-Back",2025
-574448,"Harry Tyrer",194,"2001-12-06 00:00:00","England","Goalkeeper","Goalkeeper",2025
-576121,"Josh Wilson-Esbrand",176,"2002-12-26 00:00:00","England","Defender","Left-Back",2025
-580765,"Henry Lawrence",175,"2001-09-21 00:00:00","England","Defender","Right-Back",2025
-580801,"Layton Stewart",180,"2002-09-03 00:00:00","England","Attack","Centre-Forward",2025
-581329,"Archie Brown",190,"2002-05-28 00:00:00","England","Defender","Left-Back",2025
-581669,"CJ Egan-Riley",183,"2003-01-02 00:00:00","England","Defender","Centre-Back",2025
-581672,"Samuel Iling-Junior",182,"2003-10-04 00:00:00","England","Midfield","Left Midfield",2025
-581678,"Jude Bellingham",186,"2003-06-29 00:00:00","England","Midfield","Attacking Midfield",2025
-581683,"Nile John",176,"2003-03-06 00:00:00","England","Midfield","Central Midfield",2025
-582078,"Will Dennis",188,"2000-07-10 00:00:00","England","Goalkeeper","Goalkeeper",2025
-583199,"James McAtee",180,"2002-10-18 00:00:00","England","Midfield","Attacking Midfield",2025
-583990,"Owen Bevan",186,"2003-10-26 00:00:00","Wales","Defender","Centre-Back",2025
-583997,"Marcus Dackers",201,"2003-01-09 00:00:00","Wales","Attack","Centre-Forward",2025
-584769,"Dwight McNeil",183,"1999-11-22 00:00:00","England","Attack","Left Winger",2025
-586023,"Max Watters",188,"1999-03-23 00:00:00","England","Attack","Centre-Forward",2025
-586984,"Daniel Oyegoke",188,"2003-01-03 00:00:00","England","Defender","Right-Back",2025
-586986,"Luke Plange",188,"2002-11-04 00:00:00","England","Attack","Centre-Forward",2025
-586987,"Ovie Ejeheri",195,"2003-04-23 00:00:00","England","Goalkeeper","Goalkeeper",2025
-587019,"Fin Stevens",179,"2003-04-10 00:00:00","Wales","Defender","Right-Back",2025
-589926,"Charlie Reilly",181,"2001-12-05 00:00:00","Scotland","Midfield","Left Midfield",2025
-590410,"Josh Clarke",188,"2004-07-28 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025
-591949,"Aaron Hickey",185,"2002-06-10 00:00:00","Scotland","Defender","Right-Back",2025
-596821,"Scott Banks",183,"2001-09-26 00:00:00","Scotland","Attack","Right Winger",2025
-597659,"Charlie Cresswell",190,"2002-08-17 00:00:00","England","Defender","Centre-Back",2025
-602200,"Liam Sole",175,"1999-12-21 00:00:00","England","Attack","Right Winger",2025
-603937,"Callum Jones",182,"2001-04-05 00:00:00","Wales","Midfield","Central Midfield",2025
-609881,"Tobi Oluwayemi",188,"2003-05-08 00:00:00","England","Goalkeeper","Goalkeeper",2025
-610849,"Liam Delap",186,"2003-02-08 00:00:00","England","Attack","Centre-Forward",2025
-611793,"James Hill",184,"2002-01-10 00:00:00","England","Defender","Centre-Back",2025
-611845,"Ciaron Brown",185,"1998-01-14 00:00:00","Northern Ireland","Defender","Centre-Back",2025
-611912,"Harry Sharp",189,"2001-04-04 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-612517,"Bashir Humphreys",186,"2003-03-15 00:00:00","England","Defender","Centre-Back",2025
-612749,"Isaac Price",188,"2003-09-26 00:00:00","Northern Ireland","Midfield","Central Midfield",2025
-614258,"Levi Colwill",187,"2003-02-26 00:00:00","England","Defender","Centre-Back",2025
-614811,"Joe White",186,"2002-10-01 00:00:00","England","Midfield","Attacking Midfield",2025
-618494,"Tyler Morton",185,"2002-10-31 00:00:00","England","Midfield","Defensive Midfield",2025
-621997,"Cieran Slicker",191,"2002-09-15 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-622179,"Jamie Smith",194,"2002-05-08 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-624243,"Aaron Donnelly",185,"2003-06-08 00:00:00","Northern Ireland","Defender","Centre-Back",2025
-624258,"Conor Bradley",181,"2003-07-09 00:00:00","Northern Ireland","Defender","Right-Back",2025
-624266,"Ross McCausland",183,"2003-05-12 00:00:00","Northern Ireland","Attack","Right Winger",2025
-624267,"Dale Taylor",185,"2003-12-12 00:00:00","Northern Ireland","Attack","Centre-Forward",2025
-624751,"Lyall Cameron",180,"2002-10-10 00:00:00","Scotland","Midfield","Central Midfield",2025
-624967,"Kion Etete",194,"2001-11-28 00:00:00","England","Attack","Centre-Forward",2025
-626474,"Rubin Colwill",189,"2002-04-27 00:00:00","Wales","Midfield","Attacking Midfield",2025
-627141,"Calvin Harris",183,"2000-03-20 00:00:00","England","Attack","Right Winger",2025
-627248,"Lewis Dobbin",175,"2003-01-03 00:00:00","England","Attack","Left Winger",2025
-632349,"Jarell Quansah",190,"2003-01-29 00:00:00","England","Defender","Centre-Back",2025
-633645,"Matty Connelly",179,"2003-03-02 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-633650,"Leon King",183,"2004-01-14 00:00:00","Scotland","Defender","Centre-Back",2025
-633652,"Calvin Ramsay",177,"2003-07-31 00:00:00","Scotland","Defender","Right-Back",2025
-638964,"Nathan Butler-Oyedeji",177,"2003-01-04 00:00:00","England","Attack","Centre-Forward",2025
-640026,"Shola Shoretire",179,"2004-02-02 00:00:00","England","Attack","Left Winger",2025
-644401,"Keane Lewis-Potter",170,"2001-02-22 00:00:00","England","Midfield","Left Midfield",2025
-646353,"Carl Rushworth",191,"2001-07-02 00:00:00","England","Goalkeeper","Goalkeeper",2025
-646658,"Aaron Ramsey",181,"2003-01-21 00:00:00","England","Midfield","Attacking Midfield",2025
-647280,"Kieron Bowie",190,"2002-09-21 00:00:00","Scotland","Attack","Centre-Forward",2025
-647281,"Dylan Tait",176,"2001-12-01 00:00:00","Scotland","Midfield","Central Midfield",2025
-647435,"Tyrhys Dolan",170,"2001-12-28 00:00:00","England","Attack","Right Winger",2025
-652632,"Max Johnston",185,"2003-12-26 00:00:00","Scotland","Defender","Right-Back",2025
-652633,"Lewis Neilson",184,"2003-05-15 00:00:00","Scotland","Defender","Centre-Back",2025
-652672,"Kai Fotheringham",169,"2003-04-18 00:00:00","Scotland","Attack","Right Winger",2025
-655135,"Calum Ward",188,"2000-10-17 00:00:00","England","Goalkeeper","Goalkeeper",2025
-660768,"Max Thompson",188,"2004-08-01 00:00:00","England","Goalkeeper","Goalkeeper",2025
-661053,"Jarrad Branthwaite",195,"2002-06-27 00:00:00","England","Defender","Centre-Back",2025
-662538,"Emile Acquah",191,"2000-07-13 00:00:00","England","Attack","Centre-Forward",2025
-662932,"Dane Murray",193,"2003-06-26 00:00:00","Scotland","Defender","Centre-Back",2025
-663225,"Tyler Onyango",196,"2003-03-04 00:00:00","England","Midfield","Central Midfield",2025
-667490,"Ronnie Hollingshead",188,"2004-09-09 00:00:00","Wales","Goalkeeper","Goalkeeper",2025
-667497,"Zac Williams",184,"2004-03-27 00:00:00","Wales","Defender","Centre-Back",2025
-667498,"Ben Hammond",180,"2004-10-02 00:00:00","Wales","Midfield","Central Midfield",2025
-667506,"Cameron Congreve",180,"2004-01-24 00:00:00","Wales","Attack","Right Winger",2025
-667516,"Joel Cotterill",183,"2004-10-10 00:00:00","Wales","Midfield","Central Midfield",2025
-667517,"Jordan James",182,"2004-07-02 00:00:00","Wales","Midfield","Central Midfield",2025
-670851,"Sam Mather",180,"2004-09-03 00:00:00","England","Attack","Left Winger",2025
-670858,"Lewis Hall",179,"2004-09-08 00:00:00","England","Defender","Left-Back",2025
-670860,"James Beadle",201,"2004-07-16 00:00:00","England","Goalkeeper","Goalkeeper",2025
-670880,"Jadel Katongo",184,"2004-09-14 00:00:00","England","Defender","Centre-Back",2025
-670882,"Jamie Gittens",178,"2004-08-08 00:00:00","England","Attack","Left Winger",2025
-670883,"Dane Scarlett",180,"2004-03-24 00:00:00","England","Attack","Centre-Forward",2025
-672381,"Jonathan Rowe",173,"2003-04-30 00:00:00","England","Attack","Left Winger",2025
-674809,"Josh Mulligan",175,"2002-11-12 00:00:00","Scotland","Midfield","Central Midfield",2025
-677935,"Ricky-Jade Jones",183,"2002-11-08 00:00:00","England","Attack","Centre-Forward",2025
-684210,"Jaidon Anthony",183,"1999-12-01 00:00:00","England","Attack","Left Winger",2025
-693440,"Terry Devlin",180,"2003-11-06 00:00:00","Northern Ireland","Defender","Right-Back",2025
-694901,"Jamie McDonnell",183,"2004-02-16 00:00:00","Northern Ireland","Midfield","Defensive Midfield",2025
-696181,"Romaine Mundle",172,"2003-04-24 00:00:00","England","Attack","Left Winger",2025
-696589,"Tim Iroegbunam",183,"2003-06-30 00:00:00","England","Midfield","Central Midfield",2025
-696764,"Abu Kamara",183,"2003-07-21 00:00:00","England","Attack","Right Winger",2025
-696849,"Etienne Green",191,"2000-07-19 00:00:00","England","Goalkeeper","Goalkeeper",2025
-697280,"George Earthy",180,"2004-09-05 00:00:00","England","Midfield","Attacking Midfield",2025
-698164,"Freddie Potts",183,"2003-09-12 00:00:00","England","Midfield","Defensive Midfield",2025
-701011,"Brodie Spencer",182,"2004-05-06 00:00:00","Northern Ireland","Defender","Right-Back",2025
-701021,"Ruairi McConville",193,"2005-05-01 00:00:00","Northern Ireland","Defender","Centre-Back",2025
-701057,"Rico Lewis",170,"2004-11-21 00:00:00","England","Defender","Right-Back",2025
-706700,"Lewis O'Donnell",181,"2005-06-21 00:00:00","Scotland","Midfield","Central Midfield",2025
-706815,"Harvey Davies",190,"2003-09-03 00:00:00","England","Goalkeeper","Goalkeeper",2025
-708271,"Ethan Ingram",179,"2003-04-16 00:00:00","England","Defender","Right-Back",2025
-712181,"James Wright",188,"2004-12-02 00:00:00","England","Goalkeeper","Goalkeeper",2025
-713479,"Lee Bonis",186,"1999-08-03 00:00:00","Northern Ireland","Attack","Centre-Forward",2025
-719672,"Adedire Mebude",179,"2004-05-28 00:00:00","Scotland","Attack","Right Winger",2025
-719673,"Ben Gannon-Doak",173,"2005-11-11 00:00:00","Scotland","Attack","Right Winger",2025
-719677,"Murray Johnson",191,"2004-11-13 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-719685,"Finn Yeats",178,"2004-04-19 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-726859,"Joe Hugill",188,"2003-10-19 00:00:00","England","Attack","Centre-Forward",2025
-727023,"Shayden Morris",183,"2002-03-30 00:00:00","England","Attack","Right Winger",2025
-728733,"Brooke Norton-Cuffy",181,"2004-01-12 00:00:00","England","Defender","Right-Back",2025
-730893,"Tyrick Mitchell",181,"1999-09-01 00:00:00","England","Defender","Left-Back",2025
-731466,"Teddy Sharman-Lowe",189,"2003-03-30 00:00:00","England","Goalkeeper","Goalkeeper",2025
-732119,"Kaide Gordon",173,"2004-10-05 00:00:00","England","Attack","Right Winger",2025
-732120,"Eddie Beach",196,"2003-10-09 00:00:00","Wales","Goalkeeper","Goalkeeper",2025
-734424,"Luca Stephenson",182,"2003-09-17 00:00:00","England","Defender","Right-Back",2025
-741236,"Matthew Cox",183,"2003-05-02 00:00:00","England","Goalkeeper","Goalkeeper",2025
-741238,"Omari Hutchinson",174,"2003-10-30 00:00:00","England","Midfield","Attacking Midfield",2025
-743413,"Nico O'Reilly",193,"2005-03-21 00:00:00","England","Defender","Left-Back",2025
-744149,"Adam Wharton",182,"2004-02-06 00:00:00","England","Midfield","Defensive Midfield",2025
-746997,"Aidan Denholm",175,"2003-11-09 00:00:00","Scotland","Midfield","Central Midfield",2025
-747009,"Justin Devenny",184,"2003-10-11 00:00:00","Northern Ireland","Midfield","Attacking Midfield",2025
-747598,"Elijah Campbell",186,"2004-08-02 00:00:00","England","Defender","Centre-Back",2025
-747951,"Shea Charles",189,"2003-11-05 00:00:00","Northern Ireland","Midfield","Defensive Midfield",2025
-757272,"Adam Montgomery",173,"2002-07-18 00:00:00","Scotland","Defender","Left-Back",2025
-783373,"Robbie Ure",189,"2004-02-26 00:00:00","Scotland","Attack","Centre-Forward",2025
-794437,"Jake Young",186,"2001-07-22 00:00:00","England","Attack","Centre-Forward",2025
-796037,"Charles Sagoe Jr",170,"2004-07-24 00:00:00","England","Attack","Left Winger",2025
-796297,"Jobe Bellingham",191,"2005-09-23 00:00:00","England","Midfield","Central Midfield",2025
-796300,"Alfie Dorrington",192,"2005-04-20 00:00:00","England","Defender","Centre-Back",2025
-796305,"Jamie Donley",183,"2005-01-03 00:00:00","Northern Ireland","Midfield","Attacking Midfield",2025
-796307,"Zach Mitchell",186,"2005-01-09 00:00:00","England","Defender","Centre-Back",2025
-801426,"Tommy Conway",185,"2002-08-06 00:00:00","Scotland","Attack","Centre-Forward",2025
-803401,"Ryan Andrews",181,"2004-08-26 00:00:00","England","Defender","Right-Back",2025
-805889,"Max Dean",178,"2004-02-21 00:00:00","England","Attack","Centre-Forward",2025
-808452,"Jack Milne",193,"2003-02-10 00:00:00","Scotland","Defender","Centre-Back",2025
-814820,"Ademola Ola-Adebomi",195,"2003-09-03 00:00:00","England","Attack","Centre-Forward",2025
-817612,"Luke Harris",177,"2005-03-04 00:00:00","Wales","Midfield","Attacking Midfield",2025
-820374,"Kobbie Mainoo",184,"2005-04-19 00:00:00","England","Midfield","Central Midfield",2025
-821522,"Alfie Pond",191,"2004-02-17 00:00:00","England","Defender","Centre-Back",2025
-837334,"Joel Colwill",178,"2004-10-27 00:00:00","Wales","Midfield","Attacking Midfield",2025
-843595,"Max Alleyne",185,"2005-07-21 00:00:00","England","Defender","Centre-Back",2025
-843597,"Louie Copley",184,"2006-10-20 00:00:00","England","Midfield","Central Midfield",2025
-845289,"James McConnell",180,"2004-09-13 00:00:00","England","Midfield","Defensive Midfield",2025
-845809,"Lewis Orford",182,"2006-02-18 00:00:00","England","Midfield","Central Midfield",2025
-848437,"Harrison Dudziak",178,"2006-01-09 00:00:00","England","Midfield","Attacking Midfield",2025
-848439,"Finlay Herrick",187,"2006-01-18 00:00:00","England","Goalkeeper","Goalkeeper",2025
-848465,"Ruairidh Adams",191,"2004-07-10 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-848753,"Tommy Setford",185,"2006-03-13 00:00:00","England","Goalkeeper","Goalkeeper",2025
-852939,"Stephen McMullan",184,"2004-12-31 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025
-854721,"Ben Winterburn",185,"2004-09-04 00:00:00","England","Midfield","Defensive Midfield",2025
-855256,"Alex Scott",178,"2003-08-21 00:00:00","England","Midfield","Central Midfield",2025
-855282,"Aaron Bott",188,"2004-09-06 00:00:00","England","Goalkeeper","Goalkeeper",2025
-857792,"Ted Curd",190,"2006-02-14 00:00:00","England","Goalkeeper","Goalkeeper",2025
-859951,"Ashley Phillips",196,"2005-06-26 00:00:00","England","Defender","Centre-Back",2025
-860078,"Kaden Rodney",189,"2004-10-07 00:00:00","England","Midfield","Defensive Midfield",2025
-861600,"Pierce Charles",186,"2005-07-21 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025
-862109,"Danny Imray",178,"2003-07-27 00:00:00","England","Defender","Right-Back",2025
-865993,"David Ozoh",189,"2005-05-06 00:00:00","England","Midfield","Defensive Midfield",2025
-866651,"Henry Cartwright",175,"2004-12-11 00:00:00","England","Midfield","Defensive Midfield",2025
-866655,"Tyler Dibling",178,"2006-02-17 00:00:00","England","Attack","Right Winger",2025
-867688,"Jack Hinshelwood",182,"2005-04-11 00:00:00","England","Midfield","Defensive Midfield",2025
-874043,"Louie Marsh",176,"2004-07-02 00:00:00","England","Attack","Second Striker",2025
-874538,"Ryan Trevitt",170,"2003-03-12 00:00:00","England","Midfield","Central Midfield",2025
-874902,"Travis Patterson",178,"2005-10-06 00:00:00","England","Defender","Left-Back",2025
-875581,"Adrian Blake",182,"2005-07-15 00:00:00","England","Attack","Left Winger",2025
-878150,"Amario Cozier-Duberry",170,"2005-05-29 00:00:00","England","Attack","Right Winger",2025
-882657,"Noel Buck",180,"2005-04-05 00:00:00","England","Midfield","Central Midfield",2025
-883539,"Charlie Crew",185,"2006-06-15 00:00:00","Wales","Midfield","Defensive Midfield",2025
-883540,"Callum Osmand",179,"2005-11-08 00:00:00","England","Attack","Centre-Forward",2025
-887137,"Finlay Pollock",181,"2004-06-27 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-887433,"Kadan Young",176,"2006-01-19 00:00:00","England","Attack","Left Winger",2025
-888790,"Miller Thomson",170,"2004-07-20 00:00:00","Scotland","Attack","Right Winger",2025
-890718,"Jimi Gower",181,"2004-10-01 00:00:00","England","Midfield","Central Midfield",2025
-890719,"Ethan Nwaneri",176,"2007-03-21 00:00:00","England","Midfield","Attacking Midfield",2025
-890721,"Myles Lewis-Skelly",178,"2006-09-26 00:00:00","England","Defender","Left-Back",2025
-896526,"Patrick Kelly",183,"2004-10-02 00:00:00","Northern Ireland","Midfield","Defensive Midfield",2025
-904922,"Ewan Wilson",179,"2004-11-19 00:00:00","Scotland","Defender","Left-Back",2025
-909254,"Macaulay Tait",170,"2005-08-27 00:00:00","Scotland","Midfield","Central Midfield",2025
-909482,"Luke Kenny",181,"2003-09-28 00:00:00","Scotland","Defender","Centre-Back",2025
-911424,"Tyler Fredricson",188,"2005-02-23 00:00:00","England","Defender","Centre-Back",2025
-913495,"Emran Soglo",178,"2005-07-11 00:00:00","England","Defender","Left-Back",2025
-921542,"Fraser Taylor",183,"2003-02-20 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-922462,"Lewis Koumas",182,"2005-09-19 00:00:00","Wales","Attack","Left Winger",2025
-922463,"Ben Middlemas",182,"2004-12-13 00:00:00","England","Midfield","Central Midfield",2025
-922563,"Oliver Scarles",180,"2005-12-12 00:00:00","England","Defender","Left-Back",2025
-922693,"Archie Gray",187,"2006-03-12 00:00:00","England","Midfield","Defensive Midfield",2025
-922698,"Ishé Samuels-Smith",186,"2006-06-05 00:00:00","England","Defender","Left-Back",2025
-922764,"Ben Parkinson",183,"2005-03-10 00:00:00","England","Attack","Centre-Forward",2025
-922769,"Lewis Miley",189,"2006-05-01 00:00:00","England","Midfield","Central Midfield",2025
-923708,"Liam McFarlane",196,"2004-09-26 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-924857,"Lennon Miller",182,"2006-08-25 00:00:00","Scotland","Midfield","Central Midfield",2025
-924859,"Rory Wilson",183,"2006-01-05 00:00:00","Scotland","Attack","Centre-Forward",2025
-925092,"Justin Hanks",184,"2004-09-01 00:00:00","Wales","Defender","Centre-Back",2025
-925093,"Jack Thompson",181,"2005-05-05 00:00:00","Wales","Defender","Centre-Back",2025
-926309,"Shea Lacey",167,"2007-04-14 00:00:00","England","Attack","Right Winger",2025
-933017,"Zach Abbott",180,"2006-05-13 00:00:00","England","Defender","Centre-Back",2025
-933018,"Tom Watson",190,"2006-04-08 00:00:00","England","Attack","Left Winger",2025
-933900,"Samuel Amo-Ameyaw",174,"2006-07-18 00:00:00","England","Attack","Right Winger",2025
-936874,"Tyrique George",181,"2006-02-04 00:00:00","England","Attack","Left Winger",2025
-936901,"Dominic Sadi",174,"2003-09-02 00:00:00","England","Attack","Right Winger",2025
-937840,"Harrison Jones",185,"2004-12-25 00:00:00","England","Midfield","Attacking Midfield",2025
-937845,"Joe Westley",182,"2004-10-18 00:00:00","England","Attack","Centre-Forward",2025
-939290,"Jayden Danns",183,"2006-01-16 00:00:00","England","Attack","Centre-Forward",2025
-942497,"Jahmai Simpson-Pusey",187,"2005-11-04 00:00:00","England","Defender","Centre-Back",2025
-947411,"Chris Rigg",177,"2007-06-18 00:00:00","England","Midfield","Attacking Midfield",2025
-948916,"Rudi Molotnikov",179,"2006-05-23 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-948933,"Jacob MacIntyre",176,"2006-01-29 00:00:00","Scotland","Midfield","Central Midfield",2025
-948938,"Mitchel Frame",178,"2006-01-25 00:00:00","Scotland","Defender","Left-Back",2025
-953135,"Callum Marshall",172,"2004-11-28 00:00:00","Northern Ireland","Attack","Centre-Forward",2025
-954104,"Jayden Meghoma",176,"2006-06-28 00:00:00","England","Defender","Left-Back",2025
-954105,"Jamaldeen Jimoh-Aloba",188,"2006-10-02 00:00:00","England","Midfield","Attacking Midfield",2025
-954125,"Kiano Dyer",178,"2006-11-21 00:00:00","England","Midfield","Central Midfield",2025
-961833,"Jaden Heskey",180,"2005-12-17 00:00:00","England","Midfield","Central Midfield",2025
-963878,"Daniel Adu-Adjei",179,"2005-06-21 00:00:00","England","Attack","Centre-Forward",2025
-965924,"Kai Andrews",185,"2006-08-06 00:00:00","Wales","Midfield","Central Midfield",2025
-967319,"Romain Esse",178,"2005-05-13 00:00:00","England","Attack","Right Winger",2025
-975843,"Dylan Wells",170,"2006-03-20 00:00:00","Scotland","Attack","Right Winger",2025
-979064,"Tony Yogane",178,"2005-09-24 00:00:00","England","Attack","Left Winger",2025
-980343,"Sam Chambers",176,"2007-08-18 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-982097,"Shumaira Mheuka",185,"2007-10-20 00:00:00","England","Attack","Centre-Forward",2025
-983248,"Callan McKenna",188,"2006-12-22 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025
-984593,"Triston Rowe",183,"2006-10-02 00:00:00","England","Defender","Right-Back",2025
-985544,"Ben Broggio",181,"2007-01-29 00:00:00","England","Attack","Left Winger",2025
-985546,"Callum Olusesi",187,"2007-03-11 00:00:00","England","Midfield","Central Midfield",2025
-987074,"Dylan Lawlor",188,"2006-01-01 00:00:00","Wales","Defender","Centre-Back",2025
-990997,"Jenson Jones",182,"2006-06-26 00:00:00","England","Defender","Right-Back",2025
-999743,"James Rowswell",188,"2006-07-13 00:00:00","England","Defender","Centre-Back",2025
-1001839,"Luke Graham",192,"2004-02-11 00:00:00","Scotland","Defender","Centre-Back",2025
-1001854,"Kanayo Megwa",181,"2004-03-05 00:00:00","England","Defender","Right-Back",2025
-1004708,"Josh Acheampong",190,"2006-05-05 00:00:00","England","Defender","Right-Back",2025
-1005855,"Ronan Kpakio",178,"2007-05-25 00:00:00","Wales","Defender","Right-Back",2025
-1011131,"Josh King",173,"2007-01-03 00:00:00","England","Midfield","Attacking Midfield",2025
-1011139,"Jaden Dixon",188,"2007-05-07 00:00:00","England","Defender","Centre-Back",2025
-1011147,"Mikey Moore",180,"2007-08-11 00:00:00","England","Attack","Left Winger",2025
-1011152,"Trevan Sanusi",178,"2007-04-25 00:00:00","England","Attack","Left Winger",2025
-1018830,"Jack Whittaker",178,"2006-10-14 00:00:00","England","Midfield","Attacking Midfield",2025
-1018837,"Jaydon Jones",175,"2006-11-03 00:00:00","England","Midfield","Central Midfield",2025
-1025974,"Findlay Marshall",191,"2006-04-17 00:00:00","Scotland","Midfield","Central Midfield",2025
-1026007,"Adam Forrester",175,"2005-03-31 00:00:00","Scotland","Defender","Right-Back",2025
-1026524,"Sam Amissah",184,"2007-03-07 00:00:00","England","Defender","Centre-Back",2025
-1041600,"James Wilson",184,"2007-03-06 00:00:00","Scotland","Attack","Centre-Forward",2025
-1043590,"Sam Culbert",178,"2006-05-04 00:00:00","Scotland","Attack","Left Winger",2025
-1044516,"Ethan Sutherland",189,"2006-04-25 00:00:00","Scotland","Midfield","Left Midfield",2025
-1045123,"Trey Nyoni",180,"2007-06-30 00:00:00","England","Midfield","Central Midfield",2025
-1045719,"Luca Ross",177,"2006-08-11 00:00:00","Scotland","Attack","Centre-Forward",2025
-1047280,"Divine Mukasa",180,"2007-08-22 00:00:00","England","Midfield","Attacking Midfield",2025
-1047506,"Jimmy Sinclair",177,"2006-08-11 00:00:00","England","Midfield","Right Midfield",2025
-1049020,"Stephen Mfuni",193,"2008-02-12 00:00:00","England","Defender","Centre-Back",2025
-1049905,"Aidan Borland",177,"2007-04-25 00:00:00","Scotland","Midfield","Central Midfield",2025
-1049906,"Ben Brannan",173,"2007-01-30 00:00:00","Scotland","Midfield","Central Midfield",2025
-1049911,"Tyler Fletcher",183,"2007-03-19 00:00:00","Scotland","Midfield","Central Midfield",2025
-1049914,"Finlay Hale",185,"2007-01-11 00:00:00","Scotland","Defender","Centre-Back",2025
-1050218,"Kevin Pinto",180,"2006-09-23 00:00:00","England","Defender","Right-Back",2025
-1055345,"Kieran Morrison",183,"2006-11-09 00:00:00","Northern Ireland","Attack","Right Winger",2025
-1056437,"Reigan Heskey",184,"2008-01-19 00:00:00","England","Attack","Left Winger",2025
-1063676,"Joe Bevan",178,"2004-07-15 00:00:00","Scotland","Attack","Centre-Forward",2025
-1065227,"Tom Edozie",178,"2006-05-18 00:00:00","England","Attack","Right Winger",2025
-1067349,"Sam Cleall-Harding",194,"2006-03-26 00:00:00","Scotland","Defender","Centre-Back",2025
-1071818,"Sean Neave",184,"2007-05-27 00:00:00","England","Attack","Centre-Forward",2025
-1073295,"Keelan Adams",178,"2001-11-13 00:00:00","Scotland","Defender","Right-Back",2025
-1077851,"Lewis Latona",178,"2006-09-04 00:00:00","Scotland","Midfield","Central Midfield",2025
-1078156,"Kaden Braithwaite",194,"2008-02-08 00:00:00","England","Defender","Centre-Back",2025
-1078158,"Seth Ridgeon",171,"2008-09-12 00:00:00","England","Midfield","Central Midfield",2025
-1078163,"Ayden Heaven",189,"2006-09-22 00:00:00","England","Defender","Centre-Back",2025
-1082269,"Josh Gentles",178,"2007-09-26 00:00:00","Wales","Attack","Centre-Forward",2025
-1082993,"Findlay Curtis",180,"2006-06-09 00:00:00","Scotland","Attack","Left Winger",2025
-1085296,"Miguel Freckleton",193,"2003-08-06 00:00:00","England","Defender","Centre-Back",2025
-1085591,"Bendito Mantato",180,"2008-01-25 00:00:00","England","Attack","Right Winger",2025
-1089802,"Remy Rees-Dottin",174,"2006-03-06 00:00:00","England","Attack","Centre-Forward",2025
-1091562,"Romelle Donovan",171,"2006-11-30 00:00:00","England","Attack","Right Winger",2025
-1093823,"Michael Parker",193,"2004-12-18 00:00:00","England","Defender","Centre-Back",2025
-1094179,"Alexander Smith",168,"2008-06-26 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-1107710,"Calum Adamson",185,"2007-08-07 00:00:00","Scotland","Midfield","Central Midfield",2025
-1107726,"Ezra Mayers",183,"2007-01-16 00:00:00","England","Defender","Centre-Back",2025
-1107733,"Harrison Armstrong",185,"2007-01-19 00:00:00","England","Midfield","Central Midfield",2025
-1108049,"Amara Nallo",186,"2006-11-18 00:00:00","England","Defender","Centre-Back",2025
-1108464,"Reggie Walsh",176,"2008-10-20 00:00:00","England","Midfield","Attacking Midfield",2025
-1108465,"Malachi Hardy",191,"2008-03-10 00:00:00","England","Defender","Centre-Back",2025
-1108466,"Rio Ngumoha",170,"2008-08-29 00:00:00","England","Attack","Left Winger",2025
-1108471,"Landon Emenalo",180,"2008-01-18 00:00:00","England","Defender","Left-Back",2025
-1108475,"Luca Williams-Barnett",179,"2008-10-01 00:00:00","England","Midfield","Attacking Midfield",2025
-1108476,"Harry Gray",185,"2008-10-08 00:00:00","England","Attack","Centre-Forward",2025
-1108478,"Alejandro Gomes Rodríguez",180,"2008-03-11 00:00:00","England","Attack","Centre-Forward",2025
-1112218,"Callum Penman",170,"2007-05-05 00:00:00","Scotland","Defender","Right-Back",2025
-1120418,"Freddie Simmonds",189,"2008-03-09 00:00:00","England","Defender","Centre-Back",2025
-1122712,"Braiden Graham",175,"2007-11-07 00:00:00","Northern Ireland","Attack","Centre-Forward",2025
-1131945,"TJ Carroll",197,"2007-03-22 00:00:00","England","Defender","Centre-Back",2025
-1131973,"Jack Porter",187,"2008-07-15 00:00:00","England","Goalkeeper","Goalkeeper",2025
-1144158,"Benjamin Arthur",192,"2005-10-09 00:00:00","England","Defender","Centre-Back",2025
-1147385,"Fletcher Boyd",180,"2008-01-26 00:00:00","Scotland","Midfield","Attacking Midfield",2025
-1158702,"Joseph Lacey",180,"2007-06-22 00:00:00","Wales","Midfield","Central Midfield",2025
-1160291,"Josh Gracey",196,"2007-12-14 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025
-1184841,"Godwill Kukonki",196,"2008-02-06 00:00:00","England","Defender","Centre-Back",2025
-1186523,"Zander McAllister",184,"2008-04-22 00:00:00","Scotland","Midfield","Right Midfield",2025
-1187629,"Max Dowman",183,"2009-12-31 00:00:00","England","Attack","Right Winger",2025
-1187640,"Ryan McAidoo",174,"2008-06-24 00:00:00","England","Attack","Right Winger",2025
-1196272,"Jun'ai Byfield",185,"2008-12-06 00:00:00","England","Defender","Centre-Back",2025
-1202361,"Bradley Burrowes",169,"2008-03-04 00:00:00","England","Attack","Right Winger",2025
-1208182,"Colby Donovan",186,"2006-09-07 00:00:00","Scotland","Defender","Right-Back",2025
-1214953,"Tyger Smalls",185,"2002-09-18 00:00:00","England","Attack","Right Winger",2025
-1226357,"Brian Madjo",193,"2009-01-12 00:00:00","England","Attack","Centre-Forward",2025
-1226502,"Evan Mooney",180,"2007-12-11 00:00:00","Scotland","Attack","Centre-Forward",2025
-1237740,"Andre Harriman-Annous",181,"2007-12-28 00:00:00","England","Attack","Centre-Forward",2025
-1255573,"Ryan Kavuma-McQueen",179,"2009-01-01 00:00:00","England","Attack","Right Winger",2025
-1255575,"Tynan Thompson",187,"2008-04-17 00:00:00","England","Attack","Left Winger",2025
-1263738,"Charlie Holland",180,"2009-07-03 00:00:00","England","Midfield","Defensive Midfield",2025
-1263739,"Floyd Samba",183,"2009-01-15 00:00:00","England","Midfield","Central Midfield",2025
-1287024,"Archie Traynor",191,"2008-06-09 00:00:00","Scotland","Midfield","Central Midfield",2025
-1289645,"Charlie Dewar",190,"2007-03-12 00:00:00","England","Defender","Centre-Back",2025
-1294399,"Marli Salmon",187,"2009-08-29 00:00:00","England","Defender","Centre-Back",2025
-1297889,"Harry Welsh",183,"2008-03-06 00:00:00","Scotland","Attack","Left Winger",2025
-1298557,"Ashley Hay",181,"2003-07-10 00:00:00","England","Attack","Centre-Forward",2025
-1303354,"Tye Hall",183,"2007-10-01 00:00:00","England","Midfield","Central Midfield",2025
-1336100,"Mathis Eboué",178,"2009-02-27 00:00:00","England","Attack","Left Winger",2025
-1340428,"Will Wright",190,"2008-01-01 00:00:00","England","Attack","Centre-Forward",2025
-1348941,"Joél Drakes-Thomas",180,"2009-06-09 00:00:00","England","Attack","Right Winger",2025
-1360186,"Barney Stewart",188,"2004-04-07 00:00:00","Scotland","Attack","Centre-Forward",2025
-1418336,"Charley Oosenbrugh",184,"2009-06-23 00:00:00","Scotland","Defender","Centre-Back",2025
-1420858,"Thomas Falconer",184,"2008-07-01 00:00:00","Scotland","Defender","Left-Back",2025
+"player_id","name","height_in_cm","date_of_birth","country_of_citizenship","position","sub_position","last_season","current_club_name"
+3333,"James Milner",175,"1986-01-04 00:00:00","England","Midfield","Central Midfield",2025,"Brighton & Hove Albion"
+12589,"Craig Gordon",193,"1982-12-31 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Heart of Midlothian FC"
+29712,"John Ruddy",192,"1986-10-24 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Newcastle United"
+34130,"Tom Heaton",188,"1986-04-15 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Manchester United"
+36709,"Brian Graham",188,"1987-11-23 00:00:00","Scotland","Attack","Centre-Forward",2025,"Falkirk FC"
+41131,"Trevor Carson",185,"1988-03-05 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025,"Dundee FC"
+50057,"Aaron Ramsey",178,"1990-12-26 00:00:00","Wales","Midfield","Central Midfield",2025,"UNAM Pumas"
+51452,"Joe Allen",170,"1990-03-14 00:00:00","Wales","Midfield","Central Midfield",2025,""
+51733,"Andrew Shinnie",181,"1989-07-17 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Livingston FC"
+52570,"Fraser Forster",201,"1988-03-17 00:00:00","England","Goalkeeper","Goalkeeper",2025,"AFC Bournemouth"
+55494,"Johnny Russell",178,"1990-04-08 00:00:00","Scotland","Attack","Right Winger",2025,"Dundee United FC"
+59543,"Andy Halliday",181,"1991-10-11 00:00:00","Scotland","Midfield","Defensive Midfield",2025,"Motherwell FC"
+61651,"Jordan Henderson",182,"1990-06-17 00:00:00","England","Midfield","Defensive Midfield",2025,"Brentford FC"
+61697,"Wes Foderingham",185,"1991-01-14 00:00:00","England","Goalkeeper","Goalkeeper",2025,"West Ham United"
+61841,"Adam Smith",174,"1991-04-29 00:00:00","England","Defender","Right-Back",2025,"AFC Bournemouth"
+62094,"James Tavernier",182,"1991-10-31 00:00:00","England","Defender","Right-Back",2025,"Rangers FC"
+63200,"Ashley Barnes",185,"1989-10-30 00:00:00","England","Attack","Centre-Forward",2025,"Burnley FC"
+63223,"Josh Magennis",188,"1990-08-15 00:00:00","Northern Ireland","Attack","Centre-Forward",2025,""
+67063,"Danny Welbeck",185,"1990-11-26 00:00:00","England","Attack","Centre-Forward",2025,"Brighton & Hove Albion"
+73564,"Jason Steele",188,"1990-08-18 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Brighton & Hove Albion"
+84992,"James Forrest",175,"1991-07-07 00:00:00","Scotland","Attack","Right Winger",2025,"Celtic FC"
+85177,"Nathaniel Clyne",175,"1991-04-05 00:00:00","England","Defender","Right-Back",2025,"Crystal Palace"
+85627,"Scott Bain",183,"1991-11-22 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Falkirk FC"
+91315,"Marley Watkins",178,"1990-10-17 00:00:00","Wales","Attack","Centre-Forward",2025,"Kilmarnock FC"
+91317,"Ashley Westwood",174,"1990-04-01 00:00:00","England","Midfield","Defensive Midfield",2025,"Charlotte Football Club"
+95424,"Kyle Walker",183,"1990-05-28 00:00:00","England","Defender","Right-Back",2025,"Burnley FC"
+95810,"Kieran Trippier",173,"1990-09-19 00:00:00","England","Defender","Right-Back",2025,"Newcastle United"
+95950,"Graeme Shinnie",173,"1991-08-04 00:00:00","Scotland","Midfield","Defensive Midfield",2025,"Aberdeen FC"
+98067,"Zander Clark",191,"1992-06-26 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Heart of Midlothian FC"
+99397,"Karl Darlow",190,"1990-10-08 00:00:00","Wales","Goalkeeper","Goalkeeper",2025,"Leeds United"
+103427,"Chris Smalling",194,"1989-11-22 00:00:00","England","Defender","Centre-Back",2025,"Al-Fayha FC"
+103819,"Danny Wilson",187,"1991-12-27 00:00:00","Scotland","Defender","Centre-Back",2025,"Livingston FC"
+110864,"Sam Johnstone",193,"1993-03-25 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Wolverhampton Wanderers"
+111432,"Stevie May",178,"1992-11-03 00:00:00","Scotland","Attack","Centre-Forward",2025,"Livingston FC"
+111830,"Jack Hamilton",190,"1994-03-22 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Livingston FC"
+116648,"Marcus Bettinelli",193,"1992-05-24 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Manchester City"
+118534,"Michael Keane",188,"1993-01-11 00:00:00","England","Defender","Centre-Back",2025,"Everton FC"
+119569,"Clark Robertson",188,"1993-09-05 00:00:00","Scotland","Defender","Centre-Back",2025,"Dundee FC"
+120070,"Paul McGinn",179,"1990-10-22 00:00:00","Scotland","Defender","Right-Back",2025,"Motherwell FC"
+120977,"Callum McGregor",178,"1993-06-14 00:00:00","Scotland","Midfield","Defensive Midfield",2025,"Celtic FC"
+121254,"Adam Davies",185,"1992-07-17 00:00:00","Wales","Goalkeeper","Goalkeeper",2025,"Sheffield United"
+121276,"Nathan Byrne",180,"1992-06-05 00:00:00","England","Defender","Right-Back",2025,"Charlotte Football Club"
+121385,"Grant Hanley",188,"1991-11-20 00:00:00","Scotland","Defender","Centre-Back",2025,"Hibernian FC"
+123275,"Tom Cairney",185,"1991-01-20 00:00:00","Scotland","Midfield","Central Midfield",2025,"Fulham FC"
+123536,"Simon Moore",191,"1990-05-19 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Sunderland AFC"
+123682,"Callum Wilson",180,"1992-02-27 00:00:00","England","Attack","Centre-Forward",2025,"West Ham United"
+126600,"Kenny McLean",183,"1992-01-08 00:00:00","Scotland","Midfield","Central Midfield",2025,"Norwich City"
+128262,"Scott Wootton",188,"1991-09-12 00:00:00","England","Defender","Centre-Back",2025,"Perth Glory"
+128899,"Jack Butland",196,"1993-03-10 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Rangers FC"
+130164,"Jordan Pickford",185,"1994-03-07 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Everton FC"
+130765,"Stuart Armstrong",183,"1992-03-30 00:00:00","Scotland","Midfield","Central Midfield",2025,"Aberdeen FC"
+130768,"Jonathan Bond",193,"1993-05-19 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Houston Dynamo"
+131978,"Ross Barkley",189,"1993-12-05 00:00:00","England","Midfield","Central Midfield",2025,"Aston Villa"
+132098,"Harry Kane",188,"1993-07-28 00:00:00","England","Attack","Centre-Forward",2025,"Bayern Munich"
+132203,"Marcus Fraser",182,"1994-06-23 00:00:00","Scotland","Defender","Right-Back",2025,"St. Mirren FC"
+132207,"Matty Kennedy",175,"1994-11-01 00:00:00","Northern Ireland","Attack","Left Winger",2025,"Kilmarnock FC"
+132209,"Liam Polworth",179,"1994-10-12 00:00:00","Scotland","Midfield","Central Midfield",2025,"Kilmarnock FC"
+134270,"Dan Burn",201,"1992-05-09 00:00:00","England","Defender","Centre-Back",2025,"Newcastle United"
+134425,"Raheem Sterling",170,"1994-12-08 00:00:00","England","Attack","Right Winger",2025,"Feyenoord Rotterdam"
+136401,"Daniel Bentley",193,"1993-07-13 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Wolverhampton Wanderers"
+141573,"George Saville",176,"1993-06-01 00:00:00","Northern Ireland","Midfield","Central Midfield",2025,"Luton Town"
+141660,"Jesse Lingard",174,"1992-12-15 00:00:00","England","Midfield","Attacking Midfield",2025,"Sport Club Corinthians Paulista"
+142389,"Mark Gillespie",191,"1992-03-27 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Newcastle United"
+143424,"Alex Oxlade-Chamberlain",180,"1993-08-15 00:00:00","England","Midfield","Central Midfield",2025,"Celtic FC"
+146795,"Ryan Fraser",163,"1994-02-24 00:00:00","Scotland","Attack","Left Winger",2025,"Western Sydney Wanderers"
+148153,"Lewis Dunk",192,"1991-11-21 00:00:00","England","Defender","Centre-Back",2025,"Brighton & Hove Albion"
+148215,"Nicky Devlin",183,"1993-10-17 00:00:00","Scotland","Defender","Right-Back",2025,"Aberdeen FC"
+163738,"Moses Odubajo",177,"1993-07-28 00:00:00","England","Defender","Right-Back",2025,"Athlitiki Enosi Konstantinoupoleos"
+165334,"Stuart Findlay",191,"1995-09-14 00:00:00","Scotland","Defender","Centre-Back",2025,"Heart of Midlothian FC"
+165345,"Craig Sibbald",170,"1995-05-18 00:00:00","Scotland","Midfield","Defensive Midfield",2025,"Dundee United FC"
+167268,"Paddy McNair",189,"1995-04-27 00:00:00","Northern Ireland","Defender","Centre-Back",2025,"Hull City"
+169573,"Sam Nicholson",175,"1995-01-20 00:00:00","Scotland","Midfield","Left Midfield",2025,"Motherwell FC"
+173504,"James Tarkowski",185,"1992-11-19 00:00:00","England","Defender","Centre-Back",2025,"Everton FC"
+173580,"Ryan Edwards",195,"1993-10-07 00:00:00","England","Defender","Centre-Back",2025,"Falkirk FC"
+175722,"Eric Dier",191,"1994-01-15 00:00:00","England","Defender","Centre-Back",2025,"AS Monaco"
+177130,"Simon Murray",182,"1992-03-15 00:00:00","Scotland","Attack","Centre-Forward",2025,"Dundee FC"
+177550,"Rory McKenzie",176,"1993-10-07 00:00:00","Scotland","Attack","Right Winger",2025,"Kilmarnock FC"
+177907,"Harry Maguire",194,"1993-03-05 00:00:00","England","Defender","Centre-Back",2025,"Manchester United"
+181579,"James Ward-Prowse",177,"1994-11-01 00:00:00","England","Midfield","Central Midfield",2025,"West Ham United"
+182614,"Scott Pittman",173,"1992-07-09 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Livingston FC"
+183288,"Luke Shaw",178,"1995-07-12 00:00:00","England","Defender","Left-Back",2025,"Manchester United"
+183293,"Joe Rothwell",185,"1995-01-11 00:00:00","England","Midfield","Central Midfield",2025,"Rangers FC"
+183298,"Chris Long",179,"1995-02-25 00:00:00","England","Attack","Centre-Forward",2025,"Brisbane Roar"
+183318,"Jamaal Lascelles",188,"1993-11-11 00:00:00","England","Defender","Centre-Back",2025,"Newcastle United"
+184398,"Stephen Kingsley",178,"1994-07-23 00:00:00","Scotland","Defender","Left-Back",2025,"Heart of Midlothian FC"
+185342,"Joe Newell",180,"1993-03-15 00:00:00","England","Midfield","Central Midfield",2025,"Hibernian FC"
+186337,"Stephen O'Donnell",184,"1992-05-11 00:00:00","Scotland","Defender","Right-Back",2025,"Motherwell FC"
+186590,"John Stones",188,"1994-05-28 00:00:00","England","Defender","Centre-Back",2025,"Manchester City"
+188077,"Ryan Christie",178,"1995-02-22 00:00:00","Scotland","Midfield","Central Midfield",2025,"AFC Bournemouth"
+192080,"Nick Pope",198,"1992-04-19 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Newcastle United"
+192765,"Ben Davies",181,"1993-04-24 00:00:00","Wales","Defender","Centre-Back",2025,"Tottenham Hotspur"
+193081,"Ryan Gauld",169,"1995-12-16 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Vancouver Whitecaps FC"
+193116,"John McGinn",178,"1994-10-18 00:00:00","Scotland","Midfield","Central Midfield",2025,"Aston Villa"
+193861,"Ryan Fulton",191,"1996-05-23 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Heart of Midlothian FC"
+193881,"Jordan McGhee",183,"1996-07-24 00:00:00","Scotland","Defender","Centre-Back",2025,"Motherwell FC"
+193885,"Robbie Muirhead",191,"1996-03-08 00:00:00","Scotland","Attack","Centre-Forward",2025,"Livingston FC"
+194386,"Alex Cairns",183,"1993-01-04 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Leeds United"
+196229,"Coll Donaldson",188,"1995-04-09 00:00:00","Scotland","Defender","Centre-Back",2025,"Falkirk FC"
+196722,"Remi Matthews",183,"1994-02-10 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Crystal Palace"
+197830,"Josh Sheehan",172,"1995-03-30 00:00:00","Wales","Midfield","Central Midfield",2025,""
+197838,"Jamie Vardy",179,"1987-01-11 00:00:00","England","Attack","Centre-Forward",2025,"US Cremonese"
+198516,"Harry Toffolo",183,"1995-08-19 00:00:00","England","Defender","Left-Back",2025,"Charlotte Football Club"
+199527,"Jacob Murphy",179,"1995-02-24 00:00:00","England","Attack","Right Winger",2025,"Newcastle United"
+201574,"Angus Gunn",196,"1996-01-22 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Nottingham Forest"
+202883,"Paul Digby",193,"1995-02-02 00:00:00","England","Midfield","Defensive Midfield",2025,"Dundee FC"
+202886,"Ruben Loftus-Cheek",191,"1996-01-23 00:00:00","England","Midfield","Central Midfield",2025,"AC Milan"
+203026,"Danny Ward",191,"1993-06-22 00:00:00","Wales","Goalkeeper","Goalkeeper",2025,""
+203460,"Jack Grealish",180,"1995-09-10 00:00:00","England","Attack","Left Winger",2025,"Everton FC"
+207014,"Will Hughes",185,"1995-04-17 00:00:00","England","Midfield","Central Midfield",2025,"Crystal Palace"
+208772,"Liam Kelly",184,"1996-01-23 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Rangers FC"
+208934,"Barrie McKay",175,"1994-12-30 00:00:00","Scotland","Attack","Left Winger",2025,"Livingston FC"
+209212,"Solly March",180,"1994-07-20 00:00:00","England","Attack","Right Winger",2025,"Brighton & Hove Albion"
+211121,"Liam Donnelly",181,"1996-03-07 00:00:00","Northern Ireland","Midfield","Defensive Midfield",2025,"St. Mirren FC"
+212847,"Adam Webster",190,"1995-01-04 00:00:00","England","Defender","Centre-Back",2025,"Brighton & Hove Albion"
+214666,"Connor Roberts",175,"1995-09-23 00:00:00","Wales","Defender","Right-Back",2025,"Burnley FC"
+215810,"Tom King",194,"1995-03-09 00:00:00","Wales","Goalkeeper","Goalkeeper",2025,"Everton FC"
+223971,"Gary Oliver",178,"1995-07-14 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Falkirk FC"
+225236,"Danny Armstrong",175,"1997-10-11 00:00:00","Scotland","Attack","Right Winger",2025,"FC Dinamo 1948"
+225452,"Patrick Roberts",167,"1997-02-05 00:00:00","England","Attack","Right Winger",2025,"Sunderland AFC"
+225744,"Lawrence Shankland",185,"1995-08-10 00:00:00","Scotland","Attack","Centre-Forward",2025,"Heart of Midlothian FC"
+226049,"Freddie Woodman",188,"1997-03-04 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Liverpool FC"
+226958,"Gboly Ariyibi",185,"1995-01-18 00:00:00","England","Attack","Left Winger",2025,"FK Radnicki Nis"
+226973,"Harrison Reed",181,"1995-01-27 00:00:00","England","Midfield","Central Midfield",2025,"Fulham FC"
+229970,"Tom Lawrence",175,"1994-01-13 00:00:00","Wales","Midfield","Attacking Midfield",2025,"Perth Glory"
+234803,"Andrew Robertson",178,"1994-03-11 00:00:00","Scotland","Defender","Left-Back",2025,"Liverpool FC"
+235767,"John Souttar",186,"1996-09-25 00:00:00","Scotland","Defender","Centre-Back",2025,"Rangers FC"
+235780,"Mark O'Hara",191,"1995-12-12 00:00:00","Scotland","Midfield","Defensive Midfield",2025,"St. Mirren FC"
+236953,"Sam Byram",183,"1993-09-16 00:00:00","England","Defender","Left-Back",2025,"Leeds United"
+238029,"Liam Gordon",191,"1996-01-26 00:00:00","Scotland","Defender","Centre-Back",2025,"Motherwell FC"
+238468,"Drey Wright",175,"1995-04-30 00:00:00","England","Midfield","Right Midfield",2025,"Dundee FC"
+238479,"Dave Richards",186,"1993-12-31 00:00:00","Wales","Goalkeeper","Goalkeeper",2025,"Dundee United FC"
+238585,"Declan John",178,"1995-06-30 00:00:00","Wales","Defender","Left-Back",2025,"St. Mirren FC"
+244221,"Christian Burgess",196,"1991-10-07 00:00:00","England","Defender","Centre-Back",2025,"Union Saint-Gilloise"
+244256,"Greg Kiltie",173,"1997-01-18 00:00:00","Scotland","Attack","Left Winger",2025,"Kilmarnock FC"
+244260,"Robby McCrorie",188,"1998-03-18 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Esbjerg fB"
+244261,"Calvin Miller",182,"1998-01-09 00:00:00","Scotland","Midfield","Left Midfield",2025,"Falkirk FC"
+244263,"Aidan Nesbitt",174,"1997-02-05 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Falkirk FC"
+246351,"Zach Clough",170,"1995-03-08 00:00:00","England","Attack","Right Winger",2025,"Newcastle United Jets"
+249089,"Lewis Cook",175,"1997-02-03 00:00:00","England","Midfield","Central Midfield",2025,"AFC Bournemouth"
+250426,"Adam Armstrong",173,"1997-02-10 00:00:00","England","Attack","Centre-Forward",2025,"Wolverhampton Wanderers"
+250478,"Matt Targett",183,"1995-09-18 00:00:00","England","Defender","Left-Back",2025,"Newcastle United"
+250840,"Jamie Reid",181,"1994-07-15 00:00:00","Northern Ireland","Attack","Centre-Forward",2025,""
+251587,"Blair Spittal",183,"1995-12-19 00:00:00","Scotland","Midfield","Central Midfield",2025,"Heart of Midlothian FC"
+251664,"Ivan Toney",185,"1996-03-16 00:00:00","England","Attack","Centre-Forward",2025,"Al-Ahli Saudi Football Club"
+253341,"Rob Holding",189,"1995-09-20 00:00:00","England","Defender","Centre-Back",2025,"Colorado Rapids"
+253677,"Tyrone Mings",196,"1993-03-13 00:00:00","England","Defender","Centre-Back",2025,"Aston Villa"
+253817,"Craig Halkett",183,"1995-05-29 00:00:00","Scotland","Defender","Centre-Back",2025,"Heart of Midlothian FC"
+255906,"Scott McKenna",189,"1996-11-12 00:00:00","Scotland","Defender","Centre-Back",2025,"GNK Dinamo Zagreb"
+256178,"Joe Gomez",188,"1997-05-23 00:00:00","England","Defender","Centre-Back",2025,"Liverpool FC"
+256773,"Dan Barlaser",184,"1997-01-18 00:00:00","England","Midfield","Defensive Midfield",2025,"Hibernian FC"
+258878,"Tosin Adarabioyo",197,"1997-09-24 00:00:00","England","Defender","Centre-Back",2025,"Chelsea FC"
+258883,"Jonjoe Kenny",176,"1997-03-15 00:00:00","England","Defender","Right-Back",2025,"Panthessalonikios Athlitikos Omilos Konstantinoupoliton"
+258889,"Dominic Solanke",186,"1997-09-14 00:00:00","England","Attack","Centre-Forward",2025,"Tottenham Hotspur"
+258912,"Luke Amos",179,"1997-02-23 00:00:00","England","Midfield","Central Midfield",2025,"Perth Glory"
+258915,"Jay Dasilva",170,"1998-04-22 00:00:00","Wales","Defender","Left-Back",2025,""
+258916,"Kieran Dowell",183,"1997-10-10 00:00:00","England","Midfield","Attacking Midfield",2025,"Rangers FC"
+258919,"Dean Henderson",188,"1997-03-12 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Crystal Palace"
+258923,"Marcus Rashford",185,"1997-10-31 00:00:00","England","Attack","Left Winger",2025,"FC Barcelona"
+260100,"Conor McMenamin",183,"1995-08-24 00:00:00","Northern Ireland","Attack","Left Winger",2025,"St. Mirren FC"
+268119,"Scott Tanser",182,"1994-10-23 00:00:00","England","Defender","Left-Back",2025,"St. Mirren FC"
+270596,"Cammy Kerr",180,"1995-09-10 00:00:00","Scotland","Defender","Right-Back",2025,"Livingston FC"
+272539,"David Bates",193,"1996-10-05 00:00:00","Scotland","Defender","Centre-Back",2025,"Standard Liège"
+275590,"Kieffer Moore",196,"1992-08-08 00:00:00","Wales","Attack","Centre-Forward",2025,""
+276764,"Alan Forrest",175,"1996-09-09 00:00:00","Scotland","Attack","Left Winger",2025,"Heart of Midlothian FC"
+276914,"Scott Wright",176,"1997-08-08 00:00:00","Scotland","Attack","Right Winger",2025,"Dundee FC"
+277033,"David Brooks",173,"1997-07-08 00:00:00","Wales","Attack","Right Winger",2025,"AFC Bournemouth"
+277782,"Chris Cadden",183,"1996-09-19 00:00:00","Scotland","Defender","Right-Back",2025,"Hibernian FC"
+279455,"Harry Wilson",173,"1997-03-22 00:00:00","Wales","Attack","Right Winger",2025,"Fulham FC"
+279471,"Sam Hart",183,"1996-09-10 00:00:00","England","Defender","Left-Back",2025,"Falkirk FC"
+282240,"Brad Halliday",180,"1995-07-10 00:00:00","England","Defender","Right-Back",2025,"Dundee FC"
+282939,"Luke O'Nien",174,"1994-11-21 00:00:00","England","Defender","Centre-Back",2025,"Sunderland AFC"
+284320,"Dion Charles",178,"1995-10-07 00:00:00","Northern Ireland","Attack","Centre-Forward",2025,"Huddersfield Town"
+285283,"Ross Doohan",186,"1998-03-29 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Celtic FC"
+285845,"Ainsley Maitland-Niles",180,"1997-08-29 00:00:00","England","Defender","Right-Back",2025,"Olympique Lyon"
+286263,"Jamie Sneddon",185,"1997-09-06 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Falkirk FC"
+287051,"Alex Iacovitti",193,"1997-09-02 00:00:00","Scotland","Defender","Centre-Back",2025,"St. Mirren FC"
+287167,"Joe Lolley",179,"1992-08-25 00:00:00","England","Attack","Right Winger",2025,"Sydney FC"
+288948,"Aston Oxborough",196,"1998-05-09 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Motherwell FC"
+290801,"Jamie McCart",186,"1997-06-20 00:00:00","Scotland","Defender","Centre-Back",2025,"Heart of Midlothian FC"
+291177,"Nicky Cadden",178,"1996-09-19 00:00:00","Scotland","Midfield","Left Midfield",2025,"Hibernian FC"
+291359,"Tom Lang",186,"1997-06-12 00:00:00","Scotland","Defender","Centre-Back",2025,"Falkirk FC"
+293569,"Josh Brownhill",179,"1995-12-19 00:00:00","England","Midfield","Central Midfield",2025,"Al-Shabab Club"
+294057,"James Maddison",175,"1996-11-23 00:00:00","England","Midfield","Attacking Midfield",2025,"Tottenham Hotspur"
+296978,"Liam Cullen",178,"1999-04-23 00:00:00","Wales","Midfield","Attacking Midfield",2025,"Swansea City"
+297212,"Joe Rodon",193,"1997-10-22 00:00:00","Wales","Defender","Centre-Back",2025,"Leeds United"
+299471,"Ryan Johnson",188,"1996-10-02 00:00:00","Northern Ireland","Defender","Centre-Back",2025,""
+300716,"Kieran Tierney",180,"1997-06-05 00:00:00","Scotland","Defender","Left-Back",2025,"Celtic FC"
+303254,"Fikayo Tomori",185,"1997-12-19 00:00:00","England","Defender","Centre-Back",2025,"AC Milan"
+306024,"Dominic Calvert-Lewin",189,"1997-03-16 00:00:00","England","Attack","Centre-Forward",2025,"Leeds United"
+307094,"Frankie Kent",188,"1995-11-21 00:00:00","England","Defender","Centre-Back",2025,"Heart of Midlothian FC"
+309841,"Andre Green",180,"1998-07-26 00:00:00","England","Attack","Left Winger",2025,"Panserraikos Serres"
+311351,"Lewis Morgan",178,"1996-09-30 00:00:00","Scotland","Attack","Left Winger",2025,"San Diego Football Club"
+314241,"Josh Laurent",188,"1995-05-06 00:00:00","England","Midfield","Central Midfield",2025,"Burnley FC"
+314353,"Trent Alexander-Arnold",180,"1998-10-07 00:00:00","England","Defender","Right-Back",2025,"Real Madrid"
+314367,"Marcus Edwards",168,"1998-12-03 00:00:00","England","Attack","Right Winger",2025,"Burnley FC"
+314875,"Jarrod Bowen",176,"1996-12-20 00:00:00","England","Attack","Right Winger",2025,"West Ham United"
+315969,"Scott McTominay",193,"1996-12-08 00:00:00","Scotland","Midfield","Central Midfield",2025,"SSC Napoli"
+316125,"Ben Chilwell",180,"1996-12-21 00:00:00","England","Defender","Left-Back",2025,"RC Strasbourg Alsace"
+319301,"Daniel James",171,"1997-11-10 00:00:00","Wales","Attack","Right Winger",2025,"Leeds United"
+321169,"Jordan Thompson",180,"1997-01-03 00:00:00","Northern Ireland","Midfield","Central Midfield",2025,""
+322770,"Conor Hazard",198,"1998-03-05 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025,""
+324152,"Joel Nouble",193,"1996-01-19 00:00:00","England","Attack","Centre-Forward",2025,"Livingston FC"
+324358,"Ollie Watkins",180,"1995-12-30 00:00:00","England","Attack","Centre-Forward",2025,"Aston Villa"
+328429,"Liam Henderson",191,"1996-08-23 00:00:00","Scotland","Defender","Centre-Back",2025,"Falkirk FC"
+331726,"Tammy Abraham",194,"1997-10-02 00:00:00","England","Attack","Centre-Forward",2025,"Beşiktaş Jimnastik Kulübü"
+332340,"Yan Dhanda",173,"1998-12-14 00:00:00","England","Midfield","Attacking Midfield",2025,"Dundee FC"
+332342,"Callum Slattery",180,"1999-02-08 00:00:00","England","Midfield","Central Midfield",2025,"Motherwell FC"
+334816,"Brad Lyons",176,"1997-05-26 00:00:00","Northern Ireland","Midfield","Central Midfield",2025,"Kilmarnock FC"
+335721,"Ben White",186,"1997-10-08 00:00:00","England","Defender","Right-Back",2025,"Arsenal FC"
+337284,"Ovie Ejaria",188,"1997-11-18 00:00:00","England","Attack","Left Winger",2025,"Real Oviedo"
+337290,"Shamal George",198,"1998-01-06 00:00:00","England","Goalkeeper","Goalkeeper",2025,"St. Mirren FC"
+339235,"Tom McIntyre",185,"1998-11-06 00:00:00","Scotland","Defender","Centre-Back",2025,"Aberdeen FC"
+340321,"Josh Dasilva",184,"1998-10-23 00:00:00","England","Midfield","Central Midfield",2025,"Brentford FC"
+340324,"Eddie Nketiah",175,"1999-05-30 00:00:00","England","Attack","Centre-Forward",2025,"Crystal Palace"
+340325,"Reiss Nelson",175,"1999-12-10 00:00:00","England","Attack","Left Winger",2025,"Brentford FC"
+340329,"Joe Willock",186,"1999-08-20 00:00:00","England","Midfield","Central Midfield",2025,"Newcastle United"
+341051,"Kyle Walker-Peters",173,"1997-04-13 00:00:00","England","Defender","Right-Back",2025,"West Ham United"
+341317,"Oliver Burke",188,"1997-04-07 00:00:00","Scotland","Attack","Centre-Forward",2025,"1.FC Union Berlin"
+343475,"Ben Godfrey",184,"1998-01-15 00:00:00","England","Defender","Centre-Back",2025,"Bröndby IF"
+344009,"Nathan Broadhead",178,"1998-04-05 00:00:00","Wales","Attack","Left Winger",2025,""
+344012,"Mark Harris",182,"1998-12-29 00:00:00","Wales","Attack","Centre-Forward",2025,""
+344584,"Connor McLennan",181,"1999-10-05 00:00:00","Scotland","Attack","Right Winger",2025,"Livingston FC"
+345759,"Zak Rudden",187,"2000-02-06 00:00:00","Scotland","Attack","Centre-Forward",2025,"Livingston FC"
+346018,"Jamal Lewis",178,"1998-01-25 00:00:00","Northern Ireland","Defender","Left-Back",2025,""
+346314,"Trevoh Chalobah",192,"1999-07-05 00:00:00","England","Defender","Centre-Back",2025,"Chelsea FC"
+346315,"Dujon Sterling",186,"1999-10-24 00:00:00","England","Defender","Right-Back",2025,"Rangers FC"
+346467,"Andre Dozzell",178,"1999-05-02 00:00:00","England","Midfield","Central Midfield",2025,"D.C. United"
+346482,"Dan Nlundulu",185,"1999-02-05 00:00:00","England","Attack","Centre-Forward",2025,"St. Mirren FC"
+346483,"Mason Mount",181,"1999-01-10 00:00:00","England","Midfield","Attacking Midfield",2025,"Manchester United"
+346707,"Sean Longstaff",187,"1997-10-30 00:00:00","England","Midfield","Central Midfield",2025,"Leeds United"
+346779,"Ché Adams",175,"1996-07-13 00:00:00","Scotland","Attack","Centre-Forward",2025,"Torino FC"
+347138,"Lyndon Dykes",188,"1995-10-07 00:00:00","Scotland","Attack","Centre-Forward",2025,""
+347619,"Allan Campbell",174,"1998-07-04 00:00:00","Scotland","Midfield","Central Midfield",2025,"St. Mirren FC"
+351691,"Sam Cosgrove",194,"1996-12-02 00:00:00","England","Attack","Centre-Forward",2025,"Auckland FC"
+351749,"Kalvin Phillips",179,"1995-12-02 00:00:00","England","Midfield","Defensive Midfield",2025,"Manchester City"
+357662,"Declan Rice",188,"1999-01-14 00:00:00","England","Midfield","Central Midfield",2025,"Arsenal FC"
+360661,"Kevin Nisbet",180,"1997-03-08 00:00:00","Scotland","Attack","Centre-Forward",2025,"Aberdeen FC"
+362562,"Greg Taylor",171,"1997-11-05 00:00:00","Scotland","Defender","Left-Back",2025,"Panthessalonikios Athlitikos Omilos Konstantinoupoliton"
+363223,"Jack Hendry",192,"1995-05-07 00:00:00","Scotland","Defender","Centre-Back",2025,"Al-Ettifaq Football Club"
+363227,"James Penrice",181,"1998-12-22 00:00:00","Scotland","Defender","Left-Back",2025,"Athlitiki Enosi Konstantinoupoleos"
+369523,"Kieran Wright",189,"1999-04-01 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Kilmarnock FC"
+374984,"Sean Mackie",183,"1998-11-04 00:00:00","Scotland","Defender","Left-Back",2025,"Falkirk FC"
+382096,"Bruce Anderson",173,"1998-09-23 00:00:00","Scotland","Attack","Centre-Forward",2025,"Kilmarnock FC"
+387579,"Scott Tiffoney",176,"1998-08-26 00:00:00","Scotland","Attack","Left Winger",2025,"Kilmarnock FC"
+388171,"Anthony Ralston",178,"1998-11-16 00:00:00","Scotland","Defender","Right-Back",2025,"Celtic FC"
+390156,"Callum Hendry",176,"1997-12-08 00:00:00","Scotland","Attack","Centre-Forward",2025,"Motherwell FC"
+392757,"Marc Guéhi",182,"2000-07-13 00:00:00","England","Defender","Centre-Back",2025,"Manchester City"
+392765,"Emile Smith Rowe",182,"2000-07-28 00:00:00","England","Midfield","Attacking Midfield",2025,"Fulham FC"
+392768,"Callum Hudson-Odoi",178,"2000-11-07 00:00:00","England","Attack","Left Winger",2025,"Nottingham Forest"
+392770,"Angel Gomes",168,"2000-08-31 00:00:00","England","Midfield","Attacking Midfield",2025,"Olympique Marseille"
+392771,"Ethan Ampadu",182,"2000-09-14 00:00:00","Wales","Midfield","Defensive Midfield",2025,"Leeds United"
+392775,"Ryan Sessegnon",178,"2000-05-18 00:00:00","England","Defender","Left-Back",2025,"Fulham FC"
+392777,"Jonathan Panzo",188,"2000-10-25 00:00:00","England","Defender","Centre-Back",2025,"Rio Ave FC"
+396286,"Ethan Hamilton",187,"1998-10-18 00:00:00","Scotland","Midfield","Central Midfield",2025,"Dundee FC"
+396540,"Finlay Robertson",171,"2002-11-12 00:00:00","Scotland","Midfield","Central Midfield",2025,"Dundee FC"
+398063,"Luke Southwood",185,"1997-12-06 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025,""
+398065,"Harvey Barnes",182,"1997-12-09 00:00:00","England","Attack","Left Winger",2025,"Newcastle United"
+398402,"Sam Surridge",190,"1998-07-28 00:00:00","England","Attack","Centre-Forward",2025,"Nashville SC"
+399258,"Kyle Magennis",181,"1998-08-26 00:00:00","Scotland","Midfield","Central Midfield",2025,"Kilmarnock FC"
+399434,"Marcus Tavernier",178,"1999-03-22 00:00:00","England","Midfield","Attacking Midfield",2025,"AFC Bournemouth"
+401046,"Ross MacIver",189,"1999-02-28 00:00:00","Scotland","Attack","Centre-Forward",2025,"Falkirk FC"
+401173,"Jadon Sancho",180,"2000-03-25 00:00:00","England","Attack","Left Winger",2025,"Aston Villa"
+403564,"Jon McCracken",190,"2000-05-24 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Dundee FC"
+403566,"Ryan Mullen",188,"2001-05-18 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"St. Mirren FC"
+403568,"Stephen Welsh",189,"2000-01-19 00:00:00","Scotland","Defender","Centre-Back",2025,"Motherwell FC"
+403569,"Lewis Mayo",188,"2000-03-19 00:00:00","Scotland","Defender","Centre-Back",2025,"Kilmarnock FC"
+403574,"Elliot Watt",180,"2000-03-11 00:00:00","Scotland","Midfield","Defensive Midfield",2025,"Motherwell FC"
+404384,"Rabbi Matondo",175,"2000-09-09 00:00:00","Wales","Attack","Left Winger",2025,"Sportsklubben Brann"
+406635,"Phil Foden",171,"2000-05-28 00:00:00","England","Midfield","Attacking Midfield",2025,"Manchester City"
+406694,"Jamie Brandon",173,"1998-02-05 00:00:00","Scotland","Defender","Right-Back",2025,"Kilmarnock FC"
+408872,"Paul Smyth",175,"1997-09-10 00:00:00","Northern Ireland","Attack","Right Winger",2025,"Queens Park Rangers"
+410436,"Bailey Peacock-Farrell",194,"1996-10-29 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025,""
+411267,"Harry Milne",183,"1996-10-29 00:00:00","Scotland","Defender","Left-Back",2025,"Heart of Midlothian FC"
+412607,"Eoin Toal",191,"1999-02-15 00:00:00","Northern Ireland","Defender","Centre-Back",2025,""
+412660,"Keinan Davis",189,"1998-02-13 00:00:00","England","Attack","Centre-Forward",2025,"Udinese Calcio"
+412741,"Ross Sinclair",197,"2001-05-07 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"St. Mirren FC"
+413220,"James Justin",183,"1998-02-23 00:00:00","England","Defender","Right-Back",2025,"Leeds United"
+413403,"Ezri Konsa",180,"1997-10-23 00:00:00","England","Defender","Centre-Back",2025,"Aston Villa"
+415970,"Joe Worrall",190,"1997-01-10 00:00:00","England","Defender","Centre-Back",2025,"Burnley FC"
+417346,"Jack Harrison",175,"1996-11-20 00:00:00","England","Attack","Left Winger",2025,"Leeds United"
+420808,"George Hirst",191,"1999-02-15 00:00:00","Scotland","Attack","Centre-Forward",2025,"Ipswich Town"
+423744,"Billy Gilmour",170,"2001-06-11 00:00:00","Scotland","Midfield","Defensive Midfield",2025,"SSC Napoli"
+423750,"Nicky Hogarth",182,"2001-07-04 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Falkirk FC"
+423752,"Robbie Deas",188,"2000-02-27 00:00:00","Scotland","Defender","Centre-Back",2025,"Kilmarnock FC"
+424015,"Nathan Patterson",183,"2001-10-16 00:00:00","Scotland","Defender","Right-Back",2025,"Everton FC"
+424019,"Danny Finlayson",191,"2001-01-19 00:00:00","Northern Ireland","Defender","Right-Back",2025,"Livingston FC"
+424881,"Omar Richards",174,"1998-02-15 00:00:00","England","Defender","Left-Back",2025,"Rio Ave FC"
+425902,"Ryan Yates",190,"1997-11-21 00:00:00","England","Midfield","Central Midfield",2025,"Nottingham Forest"
+426414,"Tom Lowery",168,"1997-12-31 00:00:00","England","Midfield","Central Midfield",2025,"Kilmarnock FC"
+427568,"Aaron Ramsdale",190,"1998-05-14 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Newcastle United"
+428016,"Brandon Austin",188,"1999-01-08 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Tottenham Hotspur"
+428563,"Lewis Ferguson",181,"1999-08-24 00:00:00","Scotland","Midfield","Central Midfield",2025,"Bologna Football Club 1909"
+429014,"Morgan Gibbs-White",171,"2000-01-27 00:00:00","England","Midfield","Attacking Midfield",2025,"Nottingham Forest"
+429309,"Jordan Holsgrove",180,"1999-09-10 00:00:00","Scotland","Midfield","Defensive Midfield",2025,"GD Estoril Praia"
+430310,"Andrew Irving",190,"2000-05-13 00:00:00","Scotland","Midfield","Central Midfield",2025,"West Ham United"
+431422,"Nathan Trott",188,"1998-11-21 00:00:00","England","Goalkeeper","Goalkeeper",2025,"FC Copenhagen"
+433177,"Bukayo Saka",178,"2001-09-05 00:00:00","England","Attack","Right Winger",2025,"Arsenal FC"
+433181,"Tino Anjorin",186,"2001-11-23 00:00:00","England","Midfield","Central Midfield",2025,"Torino FC"
+433183,"Tommy Doyle",172,"2001-10-17 00:00:00","England","Midfield","Central Midfield",2025,"Wolverhampton Wanderers"
+433188,"Curtis Jones",185,"2001-01-30 00:00:00","England","Midfield","Central Midfield",2025,"Liverpool FC"
+433991,"Ethan Galbraith",175,"2001-05-11 00:00:00","Northern Ireland","Midfield","Central Midfield",2025,"Swansea City"
+434981,"Toyosi Olusanya",181,"1997-10-14 00:00:00","England","Attack","Centre-Forward",2025,"Aberdeen FC"
+436034,"Ronan Hale",176,"1998-09-08 00:00:00","Northern Ireland","Attack","Centre-Forward",2025,""
+438086,"Caolan Boyd-Munce",183,"2000-01-26 00:00:00","Northern Ireland","Midfield","Central Midfield",2025,""
+443726,"James Scott",189,"2000-08-30 00:00:00","Scotland","Attack","Centre-Forward",2025,"St. Mirren FC"
+446093,"Ryan Porteous",188,"1999-03-25 00:00:00","Scotland","Defender","Centre-Back",2025,"Los Angeles Football Club"
+446712,"Lewis Smith",176,"2000-03-16 00:00:00","Scotland","Midfield","Right Midfield",2025,"Livingston FC"
+450714,"Ali McCann",176,"1999-12-04 00:00:00","Northern Ireland","Midfield","Central Midfield",2025,""
+450958,"Ross Sykes",200,"1999-03-26 00:00:00","England","Defender","Centre-Back",2025,"Union Saint-Gilloise"
+452707,"Jordan Smith",183,"1994-12-08 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Hibernian FC"
+456292,"Ellery Balcombe",190,"1999-10-15 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Brentford FC"
+457341,"Derry Murkin",183,"1999-07-27 00:00:00","England","Defender","Left-Back",2025,"FC Utrecht"
+463751,"Marc Leonard",180,"2001-12-19 00:00:00","Scotland","Midfield","Central Midfield",2025,"Heart of Midlothian FC"
+465717,"Jayden Bogle",178,"2000-07-27 00:00:00","England","Defender","Right-Back",2025,"Leeds United"
+468264,"Luke McCowan",177,"1997-12-09 00:00:00","Scotland","Midfield","Central Midfield",2025,"Celtic FC"
+470606,"Leighton Clarkson",175,"2001-10-19 00:00:00","England","Midfield","Central Midfield",2025,"Aberdeen FC"
+470607,"Brennan Johnson",186,"2001-05-23 00:00:00","Wales","Attack","Right Winger",2025,"Tottenham Hotspur"
+471004,"Luis Binks",190,"2001-09-02 00:00:00","England","Defender","Centre-Back",2025,"Bröndby IF"
+471368,"Alfie McCalmont",175,"2000-03-25 00:00:00","Northern Ireland","Midfield","Central Midfield",2025,"Central Coast Mariners"
+471690,"Max Aarons",177,"2000-01-04 00:00:00","England","Defender","Right-Back",2025,"Rangers FC"
+472423,"Reece James",180,"1999-12-08 00:00:00","England","Defender","Right-Back",2025,"Chelsea FC"
+475188,"Kiernan Dewsbury-Hall",176,"1998-09-06 00:00:00","England","Midfield","Central Midfield",2025,"Everton FC"
+475416,"Sorba Thomas",185,"1999-01-25 00:00:00","Wales","Attack","Left Winger",2025,"Stoke City"
+475946,"Anthony Patterson",189,"2000-05-10 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Sunderland AFC"
+479999,"Eberechi Eze",178,"1998-06-29 00:00:00","England","Midfield","Attacking Midfield",2025,"Arsenal FC"
+480116,"Lloyd Kelly",189,"1998-10-06 00:00:00","England","Defender","Centre-Back",2025,"Juventus FC"
+480987,"Chris Mepham",190,"1997-11-05 00:00:00","Wales","Defender","Centre-Back",2025,"West Bromwich Albion"
+482802,"Josh Campbell",182,"2000-05-06 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Hibernian FC"
+483348,"Djed Spence",184,"2000-08-09 00:00:00","England","Defender","Left-Back",2025,"Tottenham Hotspur"
+484387,"Matty Longstaff",171,"2000-03-21 00:00:00","England","Midfield","Central Midfield",2025,"Club de Foot Montréal"
+487850,"Oladapo Afolayan",180,"1997-09-11 00:00:00","England","Attack","Right Winger",2025,"FC St. Pauli"
+488362,"Conor Gallagher",182,"2000-02-06 00:00:00","England","Midfield","Central Midfield",2025,"Tottenham Hotspur"
+490362,"Jack Elliott",195,"1995-08-25 00:00:00","England","Defender","Centre-Back",2025,"Chicago Fire Soccer Club"
+491738,"Osaze Urhoghide",188,"2000-07-04 00:00:00","England","Defender","Centre-Back",2025,"FC Dallas"
+496652,"Dylan Levitt",180,"2000-11-17 00:00:00","Wales","Midfield","Central Midfield",2025,"Hibernian FC"
+496659,"Ben Cabango",186,"2000-05-30 00:00:00","Wales","Defender","Centre-Back",2025,"Swansea City"
+503679,"Rhys Williams",195,"2001-02-03 00:00:00","England","Defender","Centre-Back",2025,"Liverpool FC"
+503680,"Neco Williams",183,"2001-04-13 00:00:00","Wales","Defender","Left-Back",2025,"Nottingham Forest"
+503686,"Dan Ballard",187,"1999-09-22 00:00:00","Northern Ireland","Defender","Centre-Back",2025,"Sunderland AFC"
+503688,"Dominic Thompson",183,"2000-07-26 00:00:00","England","Defender","Left-Back",2025,"Kilmarnock FC"
+503733,"Anthony Gordon",183,"2001-02-24 00:00:00","England","Attack","Left Winger",2025,"Newcastle United"
+503743,"Morgan Rogers",187,"2002-07-26 00:00:00","England","Midfield","Attacking Midfield",2025,"Aston Villa"
+503749,"Jacob Ramsey",180,"2001-05-28 00:00:00","England","Midfield","Central Midfield",2025,"Newcastle United"
+503765,"James Hillson",187,"2001-01-14 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Chelsea FC"
+503768,"Tyreece John-Jules",183,"2001-02-14 00:00:00","England","Attack","Centre-Forward",2025,"Kilmarnock FC"
+503781,"John Buckley",173,"1999-10-13 00:00:00","England","Midfield","Central Midfield",2025,"Al-Kholood Club"
+503981,"Tino Livramento",182,"2002-11-12 00:00:00","England","Defender","Right-Back",2025,"Newcastle United"
+503987,"Noni Madueke",182,"2002-03-10 00:00:00","England","Attack","Right Winger",2025,"Arsenal FC"
+503988,"Alex Mighten",171,"2002-04-11 00:00:00","England","Attack","Left Winger",2025,"San Diego Football Club"
+504386,"Emmanuel Longelo",184,"2000-12-27 00:00:00","England","Defender","Left-Back",2025,"Motherwell FC"
+504518,"Kofi Balmer",186,"2000-09-19 00:00:00","Northern Ireland","Defender","Centre-Back",2025,"Motherwell FC"
+505219,"James Garner",182,"2001-03-13 00:00:00","England","Midfield","Defensive Midfield",2025,"Everton FC"
+511552,"Ryan Astley",184,"2001-10-04 00:00:00","Wales","Defender","Centre-Back",2025,"Dundee FC"
+512995,"Ethan Ross",173,"2001-08-15 00:00:00","Scotland","Midfield","Left Midfield",2025,"Falkirk FC"
+515544,"Trai Hume",180,"2002-03-18 00:00:00","Northern Ireland","Defender","Right-Back",2025,"Sunderland AFC"
+525247,"Maximilian Kilman",194,"1997-05-23 00:00:00","England","Defender","Centre-Back",2025,"West Ham United"
+527858,"Leon McCann",171,"2000-03-16 00:00:00","Scotland","Defender","Left-Back",2025,"Falkirk FC"
+530736,"Keyendrah Simmonds",180,"2001-05-31 00:00:00","England","Attack","Centre-Forward",2025,"HNK Vukovar 1991"
+531031,"Brad Spencer",173,"1996-05-16 00:00:00","Scotland","Midfield","Defensive Midfield",2025,"Falkirk FC"
+532178,"Sam Greenwood",180,"2002-01-26 00:00:00","England","Midfield","Attacking Midfield",2025,"Pogon Szczecin"
+532826,"Mason Greenwood",181,"2001-10-01 00:00:00","England","Attack","Right Winger",2025,"Olympique Marseille"
+539287,"Callum Timmins",182,"1999-12-23 00:00:00","England","Midfield","Central Midfield",2025,"Perth Glory"
+543164,"Rhys Norrington-Davies",181,"1999-04-22 00:00:00","Wales","Defender","Left-Back",2025,"Queens Park Rangers"
+547039,"Isaak Davies",175,"2001-09-25 00:00:00","Wales","Attack","Left Winger",2025,"Cardiff City"
+559130,"Harrison Ashby",179,"2001-11-14 00:00:00","Scotland","Defender","Right-Back",2025,"Newcastle United"
+559801,"Niall Huggins",173,"2000-12-18 00:00:00","Wales","Defender","Right-Back",2025,"Sunderland AFC"
+559806,"Ryan Edmondson",188,"2001-05-20 00:00:00","England","Attack","Centre-Forward",2025,"Central Coast Mariners"
+565675,"Jayden Richardson",184,"2000-09-04 00:00:00","England","Defender","Right-Back",2025,"St. Mirren FC"
+565822,"Harvey Elliott",170,"2003-04-04 00:00:00","England","Midfield","Attacking Midfield",2025,"Liverpool FC"
+565846,"Imari Samuels",187,"2003-02-05 00:00:00","England","Defender","Left-Back",2025,"Dundee FC"
+566677,"Nelson Abbey",187,"2003-08-28 00:00:00","England","Defender","Centre-Back",2025,"Rio Ave FC"
+566799,"James Trafford",192,"2002-10-10 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Manchester City"
+567114,"Liam Morrison",183,"2003-04-07 00:00:00","Scotland","Defender","Centre-Back",2025,"Aberdeen FC"
+567115,"Andy Winter",170,"2002-03-10 00:00:00","Scotland","Attack","Centre-Forward",2025,"Livingston FC"
+567117,"Reece McAlear",189,"2002-02-12 00:00:00","Scotland","Midfield","Central Midfield",2025,"Livingston FC"
+567129,"Josh Doig",189,"2002-05-18 00:00:00","Scotland","Defender","Left-Back",2025,"US Sassuolo"
+567148,"Harry Stone",191,"2002-04-20 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Heart of Midlothian FC"
+567151,"Connor Barron",175,"2002-08-29 00:00:00","Scotland","Midfield","Defensive Midfield",2025,"Rangers FC"
+567576,"Elliot Anderson",179,"2002-11-06 00:00:00","England","Midfield","Central Midfield",2025,"Nottingham Forest"
+568177,"Cole Palmer",185,"2002-05-06 00:00:00","England","Midfield","Attacking Midfield",2025,"Chelsea FC"
+570336,"Dan Neil",185,"2001-12-13 00:00:00","England","Midfield","Central Midfield",2025,"Sunderland AFC"
+570768,"Marvin Ekpiteta",193,"1995-08-26 00:00:00","England","Defender","Centre-Back",2025,"Hibernian FC"
+574448,"Harry Tyrer",194,"2001-12-06 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Everton FC"
+576121,"Josh Wilson-Esbrand",176,"2002-12-26 00:00:00","England","Defender","Left-Back",2025,"Radomiak Radom"
+580765,"Henry Lawrence",175,"2001-09-21 00:00:00","England","Defender","Right-Back",2025,"Standard Liège"
+580801,"Layton Stewart",180,"2002-09-03 00:00:00","England","Attack","Centre-Forward",2025,"FC Thun"
+581329,"Archie Brown",190,"2002-05-28 00:00:00","England","Defender","Left-Back",2025,"Fenerbahce"
+581669,"CJ Egan-Riley",183,"2003-01-02 00:00:00","England","Defender","Centre-Back",2025,"Olympique Marseille"
+581672,"Samuel Iling-Junior",182,"2003-10-04 00:00:00","England","Midfield","Left Midfield",2025,"Pisa Sporting Club"
+581678,"Jude Bellingham",186,"2003-06-29 00:00:00","England","Midfield","Attacking Midfield",2025,"Real Madrid"
+581683,"Nile John",176,"2003-03-06 00:00:00","England","Midfield","Central Midfield",2025,"Moreirense FC"
+582078,"Will Dennis",188,"2000-07-10 00:00:00","England","Goalkeeper","Goalkeeper",2025,"AFC Bournemouth"
+583199,"James McAtee",180,"2002-10-18 00:00:00","England","Midfield","Attacking Midfield",2025,"Nottingham Forest"
+583990,"Owen Bevan",186,"2003-10-26 00:00:00","Wales","Defender","Centre-Back",2025,"AFC Bournemouth"
+583997,"Marcus Dackers",201,"2003-01-09 00:00:00","Wales","Attack","Centre-Forward",2025,"Kilmarnock FC"
+584769,"Dwight McNeil",183,"1999-11-22 00:00:00","England","Attack","Left Winger",2025,"Everton FC"
+586023,"Max Watters",188,"1999-03-23 00:00:00","England","Attack","Centre-Forward",2025,"Dundee United FC"
+586984,"Daniel Oyegoke",188,"2003-01-03 00:00:00","England","Defender","Right-Back",2025,"Hellas Verona"
+586986,"Luke Plange",188,"2002-11-04 00:00:00","England","Attack","Centre-Forward",2025,"Grasshopper Club Zurich"
+586987,"Ovie Ejeheri",195,"2003-04-23 00:00:00","England","Goalkeeper","Goalkeeper",2025,"FC Midtjylland"
+587019,"Fin Stevens",179,"2003-04-10 00:00:00","Wales","Defender","Right-Back",2025,"FC St. Pauli"
+589926,"Charlie Reilly",181,"2001-12-05 00:00:00","Scotland","Midfield","Left Midfield",2025,"Dundee FC"
+590410,"Josh Clarke",188,"2004-07-28 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025,"Celtic FC"
+591949,"Aaron Hickey",185,"2002-06-10 00:00:00","Scotland","Defender","Right-Back",2025,"Brentford FC"
+596821,"Scott Banks",183,"2001-09-26 00:00:00","Scotland","Attack","Right Winger",2025,"FC St. Pauli"
+597659,"Charlie Cresswell",190,"2002-08-17 00:00:00","England","Defender","Centre-Back",2025,"FC Toulouse"
+602200,"Liam Sole",175,"1999-12-21 00:00:00","England","Attack","Right Winger",2025,"Livingston FC"
+603937,"Callum Jones",182,"2001-04-05 00:00:00","Wales","Midfield","Central Midfield",2025,"Dundee FC"
+609881,"Tobi Oluwayemi",188,"2003-05-08 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Kilmarnock FC"
+610849,"Liam Delap",186,"2003-02-08 00:00:00","England","Attack","Centre-Forward",2025,"Chelsea FC"
+611793,"James Hill",184,"2002-01-10 00:00:00","England","Defender","Centre-Back",2025,"AFC Bournemouth"
+611845,"Ciaron Brown",185,"1998-01-14 00:00:00","Northern Ireland","Defender","Centre-Back",2025,""
+611912,"Harry Sharp",189,"2001-04-04 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Dundee FC"
+612517,"Bashir Humphreys",186,"2003-03-15 00:00:00","England","Defender","Centre-Back",2025,"Burnley FC"
+612749,"Isaac Price",188,"2003-09-26 00:00:00","Northern Ireland","Midfield","Central Midfield",2025,"West Bromwich Albion"
+614258,"Levi Colwill",187,"2003-02-26 00:00:00","England","Defender","Centre-Back",2025,"Chelsea FC"
+614811,"Joe White",186,"2002-10-01 00:00:00","England","Midfield","Attacking Midfield",2025,"Newcastle United"
+618494,"Tyler Morton",185,"2002-10-31 00:00:00","England","Midfield","Defensive Midfield",2025,"Olympique Lyon"
+621997,"Cieran Slicker",191,"2002-09-15 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Ipswich Town"
+622179,"Jamie Smith",194,"2002-05-08 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Livingston FC"
+624243,"Aaron Donnelly",185,"2003-06-08 00:00:00","Northern Ireland","Defender","Centre-Back",2025,"Dundee FC"
+624258,"Conor Bradley",181,"2003-07-09 00:00:00","Northern Ireland","Defender","Right-Back",2025,"Liverpool FC"
+624266,"Ross McCausland",183,"2003-05-12 00:00:00","Northern Ireland","Attack","Right Winger",2025,""
+624267,"Dale Taylor",185,"2003-12-12 00:00:00","Northern Ireland","Attack","Centre-Forward",2025,""
+624751,"Lyall Cameron",180,"2002-10-10 00:00:00","Scotland","Midfield","Central Midfield",2025,"Aberdeen FC"
+624967,"Kion Etete",194,"2001-11-28 00:00:00","England","Attack","Centre-Forward",2025,"St. Mirren FC"
+626474,"Rubin Colwill",189,"2002-04-27 00:00:00","Wales","Midfield","Attacking Midfield",2025,"Cardiff City"
+627141,"Calvin Harris",183,"2000-03-20 00:00:00","England","Attack","Right Winger",2025,"Sporting Kansas City"
+627248,"Lewis Dobbin",175,"2003-01-03 00:00:00","England","Attack","Left Winger",2025,"Aston Villa"
+632349,"Jarell Quansah",190,"2003-01-29 00:00:00","England","Defender","Centre-Back",2025,"Bayer 04 Leverkusen"
+633645,"Matty Connelly",179,"2003-03-02 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Motherwell FC"
+633650,"Leon King",183,"2004-01-14 00:00:00","Scotland","Defender","Centre-Back",2025,"Rangers FC"
+633652,"Calvin Ramsay",177,"2003-07-31 00:00:00","Scotland","Defender","Right-Back",2025,"Liverpool FC"
+638964,"Nathan Butler-Oyedeji",177,"2003-01-04 00:00:00","England","Attack","Centre-Forward",2025,"Football Club Lausanne-Sport"
+640026,"Shola Shoretire",179,"2004-02-02 00:00:00","England","Attack","Left Winger",2025,"PEC Zwolle"
+644401,"Keane Lewis-Potter",170,"2001-02-22 00:00:00","England","Midfield","Left Midfield",2025,"Brentford FC"
+646353,"Carl Rushworth",191,"2001-07-02 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Brighton & Hove Albion"
+646658,"Aaron Ramsey",181,"2003-01-21 00:00:00","England","Midfield","Attacking Midfield",2025,"Burnley FC"
+647280,"Kieron Bowie",190,"2002-09-21 00:00:00","Scotland","Attack","Centre-Forward",2025,"Hibernian FC"
+647281,"Dylan Tait",176,"2001-12-01 00:00:00","Scotland","Midfield","Central Midfield",2025,"Falkirk FC"
+647435,"Tyrhys Dolan",170,"2001-12-28 00:00:00","England","Attack","Right Winger",2025,"RCD Espanyol Barcelona"
+652632,"Max Johnston",185,"2003-12-26 00:00:00","Scotland","Defender","Right-Back",2025,"Sportklub Puntigamer Sturm Graz"
+652633,"Lewis Neilson",184,"2003-05-15 00:00:00","Scotland","Defender","Centre-Back",2025,"Falkirk FC"
+652672,"Kai Fotheringham",169,"2003-04-18 00:00:00","Scotland","Attack","Right Winger",2025,"Dundee United FC"
+655135,"Calum Ward",188,"2000-10-17 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Motherwell FC"
+660768,"Max Thompson",188,"2004-08-01 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Newcastle United"
+661053,"Jarrad Branthwaite",195,"2002-06-27 00:00:00","England","Defender","Centre-Back",2025,"Everton FC"
+662538,"Emile Acquah",191,"2000-07-13 00:00:00","England","Attack","Centre-Forward",2025,"Dundee FC"
+662932,"Dane Murray",193,"2003-06-26 00:00:00","Scotland","Defender","Centre-Back",2025,"Celtic FC"
+663225,"Tyler Onyango",196,"2003-03-04 00:00:00","England","Midfield","Central Midfield",2025,"Everton FC"
+667490,"Ronnie Hollingshead",188,"2004-09-09 00:00:00","Wales","Goalkeeper","Goalkeeper",2025,"Aston Villa"
+667497,"Zac Williams",184,"2004-03-27 00:00:00","Wales","Defender","Centre-Back",2025,"Kilmarnock FC"
+667498,"Ben Hammond",180,"2004-10-02 00:00:00","Wales","Midfield","Central Midfield",2025,"Nottingham Forest"
+667506,"Cameron Congreve",180,"2004-01-24 00:00:00","Wales","Attack","Right Winger",2025,"Dundee FC"
+667516,"Joel Cotterill",183,"2004-10-10 00:00:00","Wales","Midfield","Central Midfield",2025,"Dundee FC"
+667517,"Jordan James",182,"2004-07-02 00:00:00","Wales","Midfield","Central Midfield",2025,"Stade Rennais FC"
+670851,"Sam Mather",180,"2004-09-03 00:00:00","England","Attack","Left Winger",2025,"Kayserispor"
+670858,"Lewis Hall",179,"2004-09-08 00:00:00","England","Defender","Left-Back",2025,"Newcastle United"
+670860,"James Beadle",201,"2004-07-16 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Brighton & Hove Albion"
+670880,"Jadel Katongo",184,"2004-09-14 00:00:00","England","Defender","Centre-Back",2025,"Kayserispor"
+670882,"Jamie Gittens",178,"2004-08-08 00:00:00","England","Attack","Left Winger",2025,"Chelsea FC"
+670883,"Dane Scarlett",180,"2004-03-24 00:00:00","England","Attack","Centre-Forward",2025,"Hibernian FC"
+672381,"Jonathan Rowe",173,"2003-04-30 00:00:00","England","Attack","Left Winger",2025,"Olympique Marseille"
+674809,"Josh Mulligan",175,"2002-11-12 00:00:00","Scotland","Midfield","Central Midfield",2025,"Hibernian FC"
+677935,"Ricky-Jade Jones",183,"2002-11-08 00:00:00","England","Attack","Centre-Forward",2025,"FC St. Pauli"
+684210,"Jaidon Anthony",183,"1999-12-01 00:00:00","England","Attack","Left Winger",2025,"Burnley FC"
+693440,"Terry Devlin",180,"2003-11-06 00:00:00","Northern Ireland","Defender","Right-Back",2025,""
+694901,"Jamie McDonnell",183,"2004-02-16 00:00:00","Northern Ireland","Midfield","Defensive Midfield",2025,""
+696181,"Romaine Mundle",172,"2003-04-24 00:00:00","England","Attack","Left Winger",2025,"Sunderland AFC"
+696589,"Tim Iroegbunam",183,"2003-06-30 00:00:00","England","Midfield","Central Midfield",2025,"Everton FC"
+696764,"Abu Kamara",183,"2003-07-21 00:00:00","England","Attack","Right Winger",2025,"Getafe CF"
+696849,"Etienne Green",191,"2000-07-19 00:00:00","England","Goalkeeper","Goalkeeper",2025,"FC Fredericia"
+697280,"George Earthy",180,"2004-09-05 00:00:00","England","Midfield","Attacking Midfield",2025,"West Ham United"
+698164,"Freddie Potts",183,"2003-09-12 00:00:00","England","Midfield","Defensive Midfield",2025,"West Ham United"
+701011,"Brodie Spencer",182,"2004-05-06 00:00:00","Northern Ireland","Defender","Right-Back",2025,""
+701021,"Ruairi McConville",193,"2005-05-01 00:00:00","Northern Ireland","Defender","Centre-Back",2025,"Norwich City"
+701057,"Rico Lewis",170,"2004-11-21 00:00:00","England","Defender","Right-Back",2025,"Manchester City"
+706700,"Lewis O'Donnell",181,"2005-06-21 00:00:00","Scotland","Midfield","Central Midfield",2025,"Dundee United FC"
+706815,"Harvey Davies",190,"2003-09-03 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Liverpool FC"
+708271,"Ethan Ingram",179,"2003-04-16 00:00:00","England","Defender","Right-Back",2025,"Dundee FC"
+712181,"James Wright",188,"2004-12-02 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Aston Villa"
+713479,"Lee Bonis",186,"1999-08-03 00:00:00","Northern Ireland","Attack","Centre-Forward",2025,""
+719672,"Adedire Mebude",179,"2004-05-28 00:00:00","Scotland","Attack","Right Winger",2025,"Caykur Rizespor"
+719673,"Ben Gannon-Doak",173,"2005-11-11 00:00:00","Scotland","Attack","Right Winger",2025,"Liverpool FC"
+719677,"Murray Johnson",191,"2004-11-13 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Hibernian FC"
+719685,"Finn Yeats",178,"2004-04-19 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Falkirk FC"
+726859,"Joe Hugill",188,"2003-10-19 00:00:00","England","Attack","Centre-Forward",2025,"Kilmarnock FC"
+727023,"Shayden Morris",183,"2002-03-30 00:00:00","England","Attack","Right Winger",2025,"Aberdeen FC"
+728733,"Brooke Norton-Cuffy",181,"2004-01-12 00:00:00","England","Defender","Right-Back",2025,"Genoa CFC"
+730893,"Tyrick Mitchell",181,"1999-09-01 00:00:00","England","Defender","Left-Back",2025,"Crystal Palace"
+731466,"Teddy Sharman-Lowe",189,"2003-03-30 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Chelsea FC"
+732119,"Kaide Gordon",173,"2004-10-05 00:00:00","England","Attack","Right Winger",2025,"Liverpool FC"
+732120,"Eddie Beach",196,"2003-10-09 00:00:00","Wales","Goalkeeper","Goalkeeper",2025,"Kilmarnock FC"
+734424,"Luca Stephenson",182,"2003-09-17 00:00:00","England","Defender","Right-Back",2025,"Dundee United FC"
+741236,"Matthew Cox",183,"2003-05-02 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Brentford FC"
+741238,"Omari Hutchinson",174,"2003-10-30 00:00:00","England","Midfield","Attacking Midfield",2025,"Nottingham Forest"
+743413,"Nico O'Reilly",193,"2005-03-21 00:00:00","England","Defender","Left-Back",2025,"Manchester City"
+744149,"Adam Wharton",182,"2004-02-06 00:00:00","England","Midfield","Defensive Midfield",2025,"Crystal Palace"
+746997,"Aidan Denholm",175,"2003-11-09 00:00:00","Scotland","Midfield","Central Midfield",2025,"Livingston FC"
+747009,"Justin Devenny",184,"2003-10-11 00:00:00","Northern Ireland","Midfield","Attacking Midfield",2025,"Crystal Palace"
+747598,"Elijah Campbell",186,"2004-08-02 00:00:00","England","Defender","Centre-Back",2025,"Everton FC"
+747951,"Shea Charles",189,"2003-11-05 00:00:00","Northern Ireland","Midfield","Defensive Midfield",2025,"Southampton FC"
+757272,"Adam Montgomery",173,"2002-07-18 00:00:00","Scotland","Defender","Left-Back",2025,"Livingston FC"
+783373,"Robbie Ure",189,"2004-02-26 00:00:00","Scotland","Attack","Centre-Forward",2025,"IK Sirius"
+794437,"Jake Young",186,"2001-07-22 00:00:00","England","Attack","Centre-Forward",2025,"St. Mirren FC"
+796037,"Charles Sagoe Jr",170,"2004-07-24 00:00:00","England","Attack","Left Winger",2025,"Kalmar Fotbollförening"
+796297,"Jobe Bellingham",191,"2005-09-23 00:00:00","England","Midfield","Central Midfield",2025,"Borussia Dortmund"
+796300,"Alfie Dorrington",192,"2005-04-20 00:00:00","England","Defender","Centre-Back",2025,"Aberdeen FC"
+796305,"Jamie Donley",183,"2005-01-03 00:00:00","Northern Ireland","Midfield","Attacking Midfield",2025,""
+796307,"Zach Mitchell",186,"2005-01-09 00:00:00","England","Defender","Centre-Back",2025,"Hibernian FC"
+801426,"Tommy Conway",185,"2002-08-06 00:00:00","Scotland","Attack","Centre-Forward",2025,"Middlesbrough FC"
+803401,"Ryan Andrews",181,"2004-08-26 00:00:00","England","Defender","Right-Back",2025,"BSC Young Boys"
+805889,"Max Dean",178,"2004-02-21 00:00:00","England","Attack","Centre-Forward",2025,"KAA Gent"
+808452,"Jack Milne",193,"2003-02-10 00:00:00","Scotland","Defender","Centre-Back",2025,"Aberdeen FC"
+814820,"Ademola Ola-Adebomi",195,"2003-09-03 00:00:00","England","Attack","Centre-Forward",2025,"WSG Tirol"
+817612,"Luke Harris",177,"2005-03-04 00:00:00","Wales","Midfield","Attacking Midfield",2025,"Fulham FC"
+820374,"Kobbie Mainoo",184,"2005-04-19 00:00:00","England","Midfield","Central Midfield",2025,"Manchester United"
+821522,"Alfie Pond",191,"2004-02-17 00:00:00","England","Defender","Centre-Back",2025,"Wolverhampton Wanderers"
+837334,"Joel Colwill",178,"2004-10-27 00:00:00","Wales","Midfield","Attacking Midfield",2025,"Cardiff City"
+843595,"Max Alleyne",185,"2005-07-21 00:00:00","England","Defender","Centre-Back",2025,"Manchester City"
+843597,"Louie Copley",184,"2006-10-20 00:00:00","England","Midfield","Central Midfield",2025,"Arsenal FC"
+845289,"James McConnell",180,"2004-09-13 00:00:00","England","Midfield","Defensive Midfield",2025,"Liverpool FC"
+845809,"Lewis Orford",182,"2006-02-18 00:00:00","England","Midfield","Central Midfield",2025,"West Ham United"
+848437,"Harrison Dudziak",178,"2006-01-09 00:00:00","England","Midfield","Attacking Midfield",2025,"Arsenal FC"
+848439,"Finlay Herrick",187,"2006-01-18 00:00:00","England","Goalkeeper","Goalkeeper",2025,"West Ham United"
+848465,"Ruairidh Adams",191,"2004-07-10 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Dundee United FC"
+848753,"Tommy Setford",185,"2006-03-13 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Arsenal FC"
+852939,"Stephen McMullan",184,"2004-12-31 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025,""
+854721,"Ben Winterburn",185,"2004-09-04 00:00:00","England","Midfield","Defensive Midfield",2025,"AFC Bournemouth"
+855256,"Alex Scott",178,"2003-08-21 00:00:00","England","Midfield","Central Midfield",2025,"AFC Bournemouth"
+855282,"Aaron Bott",188,"2004-09-06 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Nottingham Forest"
+857792,"Ted Curd",190,"2006-02-14 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Chelsea FC"
+859951,"Ashley Phillips",196,"2005-06-26 00:00:00","England","Defender","Centre-Back",2025,"Tottenham Hotspur"
+860078,"Kaden Rodney",189,"2004-10-07 00:00:00","England","Midfield","Defensive Midfield",2025,"Crystal Palace"
+861600,"Pierce Charles",186,"2005-07-21 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025,""
+862109,"Danny Imray",178,"2003-07-27 00:00:00","England","Defender","Right-Back",2025,"Crystal Palace"
+865993,"David Ozoh",189,"2005-05-06 00:00:00","England","Midfield","Defensive Midfield",2025,"Crystal Palace"
+866651,"Henry Cartwright",175,"2004-12-11 00:00:00","England","Midfield","Defensive Midfield",2025,"Falkirk FC"
+866655,"Tyler Dibling",178,"2006-02-17 00:00:00","England","Attack","Right Winger",2025,"Everton FC"
+867688,"Jack Hinshelwood",182,"2005-04-11 00:00:00","England","Midfield","Defensive Midfield",2025,"Brighton & Hove Albion"
+874043,"Louie Marsh",176,"2004-07-02 00:00:00","England","Attack","Second Striker",2025,"Falkirk FC"
+874538,"Ryan Trevitt",170,"2003-03-12 00:00:00","England","Midfield","Central Midfield",2025,"Brentford FC"
+874902,"Travis Patterson",178,"2005-10-06 00:00:00","England","Defender","Left-Back",2025,"Aston Villa"
+875581,"Adrian Blake",182,"2005-07-15 00:00:00","England","Attack","Left Winger",2025,"FC Utrecht"
+878150,"Amario Cozier-Duberry",170,"2005-05-29 00:00:00","England","Attack","Right Winger",2025,"Brighton & Hove Albion"
+882657,"Noel Buck",180,"2005-04-05 00:00:00","England","Midfield","Central Midfield",2025,"San Jose Earthquakes"
+883539,"Charlie Crew",185,"2006-06-15 00:00:00","Wales","Midfield","Defensive Midfield",2025,"Leeds United"
+883540,"Callum Osmand",179,"2005-11-08 00:00:00","England","Attack","Centre-Forward",2025,"Celtic FC"
+887137,"Finlay Pollock",181,"2004-06-27 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Heart of Midlothian FC"
+887433,"Kadan Young",176,"2006-01-19 00:00:00","England","Attack","Left Winger",2025,"Aston Villa"
+888790,"Miller Thomson",170,"2004-07-20 00:00:00","Scotland","Attack","Right Winger",2025,"Dundee United FC"
+890718,"Jimi Gower",181,"2004-10-01 00:00:00","England","Midfield","Central Midfield",2025,"Moreirense FC"
+890719,"Ethan Nwaneri",176,"2007-03-21 00:00:00","England","Midfield","Attacking Midfield",2025,"Olympique Marseille"
+890721,"Myles Lewis-Skelly",178,"2006-09-26 00:00:00","England","Defender","Left-Back",2025,"Arsenal FC"
+896526,"Patrick Kelly",183,"2004-10-02 00:00:00","Northern Ireland","Midfield","Defensive Midfield",2025,""
+904922,"Ewan Wilson",179,"2004-11-19 00:00:00","Scotland","Defender","Left-Back",2025,"Motherwell FC"
+909254,"Macaulay Tait",170,"2005-08-27 00:00:00","Scotland","Midfield","Central Midfield",2025,"Livingston FC"
+909482,"Luke Kenny",181,"2003-09-28 00:00:00","Scotland","Defender","Centre-Back",2025,"St. Mirren FC"
+911424,"Tyler Fredricson",188,"2005-02-23 00:00:00","England","Defender","Centre-Back",2025,"Manchester United"
+913495,"Emran Soglo",178,"2005-07-11 00:00:00","England","Defender","Left-Back",2025,"Sportklub Puntigamer Sturm Graz"
+921542,"Fraser Taylor",183,"2003-02-20 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"St. Mirren FC"
+922462,"Lewis Koumas",182,"2005-09-19 00:00:00","Wales","Attack","Left Winger",2025,"Hull City"
+922463,"Ben Middlemas",182,"2004-12-13 00:00:00","England","Midfield","Central Midfield",2025,"Sunderland AFC"
+922563,"Oliver Scarles",180,"2005-12-12 00:00:00","England","Defender","Left-Back",2025,"West Ham United"
+922693,"Archie Gray",187,"2006-03-12 00:00:00","England","Midfield","Defensive Midfield",2025,"Tottenham Hotspur"
+922698,"Ishé Samuels-Smith",186,"2006-06-05 00:00:00","England","Defender","Left-Back",2025,"RC Strasbourg Alsace"
+922764,"Ben Parkinson",183,"2005-03-10 00:00:00","England","Attack","Centre-Forward",2025,"Falkirk FC"
+922769,"Lewis Miley",189,"2006-05-01 00:00:00","England","Midfield","Central Midfield",2025,"Newcastle United"
+923708,"Liam McFarlane",196,"2004-09-26 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"Heart of Midlothian FC"
+924857,"Lennon Miller",182,"2006-08-25 00:00:00","Scotland","Midfield","Central Midfield",2025,"Udinese Calcio"
+924859,"Rory Wilson",183,"2006-01-05 00:00:00","Scotland","Attack","Centre-Forward",2025,"Sportklub Puntigamer Sturm Graz"
+925092,"Justin Hanks",184,"2004-09-01 00:00:00","Wales","Defender","Centre-Back",2025,"Nottingham Forest"
+925093,"Jack Thompson",181,"2005-05-05 00:00:00","Wales","Defender","Centre-Back",2025,"Nottingham Forest"
+926309,"Shea Lacey",167,"2007-04-14 00:00:00","England","Attack","Right Winger",2025,"Manchester United"
+933017,"Zach Abbott",180,"2006-05-13 00:00:00","England","Defender","Centre-Back",2025,"Nottingham Forest"
+933018,"Tom Watson",190,"2006-04-08 00:00:00","England","Attack","Left Winger",2025,"Brighton & Hove Albion"
+933900,"Samuel Amo-Ameyaw",174,"2006-07-18 00:00:00","England","Attack","Right Winger",2025,"RC Strasbourg Alsace"
+936874,"Tyrique George",181,"2006-02-04 00:00:00","England","Attack","Left Winger",2025,"Chelsea FC"
+936901,"Dominic Sadi",174,"2003-09-02 00:00:00","England","Attack","Right Winger",2025,"AFC Bournemouth"
+937840,"Harrison Jones",185,"2004-12-25 00:00:00","England","Midfield","Attacking Midfield",2025,"Sunderland AFC"
+937845,"Joe Westley",182,"2004-10-18 00:00:00","England","Attack","Centre-Forward",2025,"Dundee FC"
+939290,"Jayden Danns",183,"2006-01-16 00:00:00","England","Attack","Centre-Forward",2025,"Liverpool FC"
+942497,"Jahmai Simpson-Pusey",187,"2005-11-04 00:00:00","England","Defender","Centre-Back",2025,"1.FC Köln"
+947411,"Chris Rigg",177,"2007-06-18 00:00:00","England","Midfield","Attacking Midfield",2025,"Sunderland AFC"
+948916,"Rudi Molotnikov",179,"2006-05-23 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Hibernian FC"
+948933,"Jacob MacIntyre",176,"2006-01-29 00:00:00","Scotland","Midfield","Central Midfield",2025,"Hibernian FC"
+948938,"Mitchel Frame",178,"2006-01-25 00:00:00","Scotland","Defender","Left-Back",2025,"Aberdeen FC"
+953135,"Callum Marshall",172,"2004-11-28 00:00:00","Northern Ireland","Attack","Centre-Forward",2025,"West Ham United"
+954104,"Jayden Meghoma",176,"2006-06-28 00:00:00","England","Defender","Left-Back",2025,"Brentford FC"
+954105,"Jamaldeen Jimoh-Aloba",188,"2006-10-02 00:00:00","England","Midfield","Attacking Midfield",2025,"Aston Villa"
+954125,"Kiano Dyer",178,"2006-11-21 00:00:00","England","Midfield","Central Midfield",2025,"FC Volendam"
+961833,"Jaden Heskey",180,"2005-12-17 00:00:00","England","Midfield","Central Midfield",2025,"Manchester City"
+963878,"Daniel Adu-Adjei",179,"2005-06-21 00:00:00","England","Attack","Centre-Forward",2025,"HNK Rijeka"
+965924,"Kai Andrews",185,"2006-08-06 00:00:00","Wales","Midfield","Central Midfield",2025,"Hibernian FC"
+967319,"Romain Esse",178,"2005-05-13 00:00:00","England","Attack","Right Winger",2025,"Crystal Palace"
+975843,"Dylan Wells",170,"2006-03-20 00:00:00","Scotland","Attack","Right Winger",2025,"Motherwell FC"
+979064,"Tony Yogane",178,"2005-09-24 00:00:00","England","Attack","Left Winger",2025,"Dundee FC"
+980343,"Sam Chambers",176,"2007-08-18 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Leeds United"
+982097,"Shumaira Mheuka",185,"2007-10-20 00:00:00","England","Attack","Centre-Forward",2025,"Chelsea FC"
+983248,"Callan McKenna",188,"2006-12-22 00:00:00","Scotland","Goalkeeper","Goalkeeper",2025,"AFC Bournemouth"
+984593,"Triston Rowe",183,"2006-10-02 00:00:00","England","Defender","Right-Back",2025,"Aston Villa"
+985544,"Ben Broggio",181,"2007-01-29 00:00:00","England","Attack","Left Winger",2025,"Falkirk FC"
+985546,"Callum Olusesi",187,"2007-03-11 00:00:00","England","Midfield","Central Midfield",2025,"Tottenham Hotspur"
+987074,"Dylan Lawlor",188,"2006-01-01 00:00:00","Wales","Defender","Centre-Back",2025,"Cardiff City"
+990997,"Jenson Jones",182,"2006-06-26 00:00:00","England","Defender","Right-Back",2025,"Sunderland AFC"
+999743,"James Rowswell",188,"2006-07-13 00:00:00","England","Defender","Centre-Back",2025,"Tottenham Hotspur"
+1001839,"Luke Graham",192,"2004-02-11 00:00:00","Scotland","Defender","Centre-Back",2025,"Dundee FC"
+1001854,"Kanayo Megwa",181,"2004-03-05 00:00:00","England","Defender","Right-Back",2025,"Hibernian FC"
+1004708,"Josh Acheampong",190,"2006-05-05 00:00:00","England","Defender","Right-Back",2025,"Chelsea FC"
+1005855,"Ronan Kpakio",178,"2007-05-25 00:00:00","Wales","Defender","Right-Back",2025,"Cardiff City"
+1011131,"Josh King",173,"2007-01-03 00:00:00","England","Midfield","Attacking Midfield",2025,"Fulham FC"
+1011139,"Jaden Dixon",188,"2007-05-07 00:00:00","England","Defender","Centre-Back",2025,"Arsenal FC"
+1011147,"Mikey Moore",180,"2007-08-11 00:00:00","England","Attack","Left Winger",2025,"Rangers FC"
+1011152,"Trevan Sanusi",178,"2007-04-25 00:00:00","England","Attack","Left Winger",2025,"FC Lorient"
+1018830,"Jack Whittaker",178,"2006-10-14 00:00:00","England","Midfield","Attacking Midfield",2025,"Sunderland AFC"
+1018837,"Jaydon Jones",175,"2006-11-03 00:00:00","England","Midfield","Central Midfield",2025,"Sunderland AFC"
+1025974,"Findlay Marshall",191,"2006-04-17 00:00:00","Scotland","Midfield","Central Midfield",2025,"Aberdeen FC"
+1026007,"Adam Forrester",175,"2005-03-31 00:00:00","Scotland","Defender","Right-Back",2025,"Heart of Midlothian FC"
+1026524,"Sam Amissah",184,"2007-03-07 00:00:00","England","Defender","Centre-Back",2025,"Fulham FC"
+1041600,"James Wilson",184,"2007-03-06 00:00:00","Scotland","Attack","Centre-Forward",2025,"Tottenham Hotspur"
+1043590,"Sam Culbert",178,"2006-05-04 00:00:00","Scotland","Attack","Left Winger",2025,"Livingston FC"
+1044516,"Ethan Sutherland",189,"2006-04-25 00:00:00","Scotland","Midfield","Left Midfield",2025,"Wolverhampton Wanderers"
+1045123,"Trey Nyoni",180,"2007-06-30 00:00:00","England","Midfield","Central Midfield",2025,"Liverpool FC"
+1045719,"Luca Ross",177,"2006-08-11 00:00:00","Scotland","Attack","Centre-Forward",2025,"Motherwell FC"
+1047280,"Divine Mukasa",180,"2007-08-22 00:00:00","England","Midfield","Attacking Midfield",2025,"Manchester City"
+1047506,"Jimmy Sinclair",177,"2006-08-11 00:00:00","England","Midfield","Right Midfield",2025,"Nottingham Forest"
+1049020,"Stephen Mfuni",193,"2008-02-12 00:00:00","England","Defender","Centre-Back",2025,"Manchester City"
+1049905,"Aidan Borland",177,"2007-04-25 00:00:00","Scotland","Midfield","Central Midfield",2025,"Aston Villa"
+1049906,"Ben Brannan",173,"2007-01-30 00:00:00","Scotland","Midfield","Central Midfield",2025,"Kilmarnock FC"
+1049911,"Tyler Fletcher",183,"2007-03-19 00:00:00","Scotland","Midfield","Central Midfield",2025,"Manchester United"
+1049914,"Finlay Hale",185,"2007-01-11 00:00:00","Scotland","Defender","Centre-Back",2025,"Celtic FC"
+1050218,"Kevin Pinto",180,"2006-09-23 00:00:00","England","Defender","Right-Back",2025,"SL Benfica"
+1055345,"Kieran Morrison",183,"2006-11-09 00:00:00","Northern Ireland","Attack","Right Winger",2025,"Liverpool FC"
+1056437,"Reigan Heskey",184,"2008-01-19 00:00:00","England","Attack","Left Winger",2025,"Manchester City"
+1063676,"Joe Bevan",178,"2004-07-15 00:00:00","Scotland","Attack","Centre-Forward",2025,"Dundee FC"
+1065227,"Tom Edozie",178,"2006-05-18 00:00:00","England","Attack","Right Winger",2025,"Wolverhampton Wanderers"
+1067349,"Sam Cleall-Harding",194,"2006-03-26 00:00:00","Scotland","Defender","Centre-Back",2025,"Dundee United FC"
+1071818,"Sean Neave",184,"2007-05-27 00:00:00","England","Attack","Centre-Forward",2025,"Newcastle United"
+1073295,"Keelan Adams",178,"2001-11-13 00:00:00","Scotland","Defender","Right-Back",2025,"Falkirk FC"
+1077851,"Lewis Latona",178,"2006-09-04 00:00:00","Scotland","Midfield","Central Midfield",2025,"Livingston FC"
+1078156,"Kaden Braithwaite",194,"2008-02-08 00:00:00","England","Defender","Centre-Back",2025,"Manchester City"
+1078158,"Seth Ridgeon",171,"2008-09-12 00:00:00","England","Midfield","Central Midfield",2025,"Fulham FC"
+1078163,"Ayden Heaven",189,"2006-09-22 00:00:00","England","Defender","Centre-Back",2025,"Manchester United"
+1082269,"Josh Gentles",178,"2007-09-26 00:00:00","Wales","Attack","Centre-Forward",2025,"Rangers FC"
+1082993,"Findlay Curtis",180,"2006-06-09 00:00:00","Scotland","Attack","Left Winger",2025,"Kilmarnock FC"
+1085296,"Miguel Freckleton",193,"2003-08-06 00:00:00","England","Defender","Centre-Back",2025,"St. Mirren FC"
+1085591,"Bendito Mantato",180,"2008-01-25 00:00:00","England","Attack","Right Winger",2025,"Manchester United"
+1089802,"Remy Rees-Dottin",174,"2006-03-06 00:00:00","England","Attack","Centre-Forward",2025,"AFC Bournemouth"
+1091562,"Romelle Donovan",171,"2006-11-30 00:00:00","England","Attack","Right Winger",2025,"Brentford FC"
+1093823,"Michael Parker",193,"2004-12-18 00:00:00","England","Defender","Centre-Back",2025,"Örgryte IS"
+1094179,"Alexander Smith",168,"2008-06-26 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Rangers FC"
+1107710,"Calum Adamson",185,"2007-08-07 00:00:00","Scotland","Midfield","Central Midfield",2025,"Rangers FC"
+1107726,"Ezra Mayers",183,"2007-01-16 00:00:00","England","Defender","Centre-Back",2025,"West Ham United"
+1107733,"Harrison Armstrong",185,"2007-01-19 00:00:00","England","Midfield","Central Midfield",2025,"Everton FC"
+1108049,"Amara Nallo",186,"2006-11-18 00:00:00","England","Defender","Centre-Back",2025,"Liverpool FC"
+1108464,"Reggie Walsh",176,"2008-10-20 00:00:00","England","Midfield","Attacking Midfield",2025,"Chelsea FC"
+1108465,"Malachi Hardy",191,"2008-03-10 00:00:00","England","Defender","Centre-Back",2025,"Tottenham Hotspur"
+1108466,"Rio Ngumoha",170,"2008-08-29 00:00:00","England","Attack","Left Winger",2025,"Liverpool FC"
+1108471,"Landon Emenalo",180,"2008-01-18 00:00:00","England","Defender","Left-Back",2025,"Chelsea FC"
+1108475,"Luca Williams-Barnett",179,"2008-10-01 00:00:00","England","Midfield","Attacking Midfield",2025,"Tottenham Hotspur"
+1108476,"Harry Gray",185,"2008-10-08 00:00:00","England","Attack","Centre-Forward",2025,"Leeds United"
+1108478,"Alejandro Gomes Rodríguez",180,"2008-03-11 00:00:00","England","Attack","Centre-Forward",2025,"Olympique Lyon"
+1112218,"Callum Penman",170,"2007-05-05 00:00:00","Scotland","Defender","Right-Back",2025,"St. Mirren FC"
+1120418,"Freddie Simmonds",189,"2008-03-09 00:00:00","England","Defender","Centre-Back",2025,"Brighton & Hove Albion"
+1122712,"Braiden Graham",175,"2007-11-07 00:00:00","Northern Ireland","Attack","Centre-Forward",2025,"Everton FC"
+1131945,"TJ Carroll",197,"2007-03-22 00:00:00","England","Defender","Centre-Back",2025,"Aston Villa"
+1131973,"Jack Porter",187,"2008-07-15 00:00:00","England","Goalkeeper","Goalkeeper",2025,"Arsenal FC"
+1144158,"Benjamin Arthur",192,"2005-10-09 00:00:00","England","Defender","Centre-Back",2025,"Brentford FC"
+1147385,"Fletcher Boyd",180,"2008-01-26 00:00:00","Scotland","Midfield","Attacking Midfield",2025,"Aberdeen FC"
+1158702,"Joseph Lacey",180,"2007-06-22 00:00:00","Wales","Midfield","Central Midfield",2025,"Sydney FC"
+1160291,"Josh Gracey",196,"2007-12-14 00:00:00","Northern Ireland","Goalkeeper","Goalkeeper",2025,"Wolverhampton Wanderers"
+1184841,"Godwill Kukonki",196,"2008-02-06 00:00:00","England","Defender","Centre-Back",2025,"Manchester United"
+1186523,"Zander McAllister",184,"2008-04-22 00:00:00","Scotland","Midfield","Right Midfield",2025,"Motherwell FC"
+1187629,"Max Dowman",183,"2009-12-31 00:00:00","England","Attack","Right Winger",2025,"Arsenal FC"
+1187640,"Ryan McAidoo",174,"2008-06-24 00:00:00","England","Attack","Right Winger",2025,"Manchester City"
+1196272,"Jun'ai Byfield",185,"2008-12-06 00:00:00","England","Defender","Centre-Back",2025,"Tottenham Hotspur"
+1202361,"Bradley Burrowes",169,"2008-03-04 00:00:00","England","Attack","Right Winger",2025,"Aston Villa"
+1208182,"Colby Donovan",186,"2006-09-07 00:00:00","Scotland","Defender","Right-Back",2025,"Celtic FC"
+1214953,"Tyger Smalls",185,"2002-09-18 00:00:00","England","Attack","Right Winger",2025,"Charlotte Football Club"
+1226357,"Brian Madjo",193,"2009-01-12 00:00:00","England","Attack","Centre-Forward",2025,"FC Metz"
+1226502,"Evan Mooney",180,"2007-12-11 00:00:00","Scotland","Attack","Centre-Forward",2025,"St. Mirren FC"
+1237740,"Andre Harriman-Annous",181,"2007-12-28 00:00:00","England","Attack","Centre-Forward",2025,"Arsenal FC"
+1255573,"Ryan Kavuma-McQueen",179,"2009-01-01 00:00:00","England","Attack","Right Winger",2025,"Chelsea FC"
+1255575,"Tynan Thompson",187,"2008-04-17 00:00:00","England","Attack","Left Winger",2025,"Tottenham Hotspur"
+1263738,"Charlie Holland",180,"2009-07-03 00:00:00","England","Midfield","Defensive Midfield",2025,"Chelsea FC"
+1263739,"Floyd Samba",183,"2009-01-15 00:00:00","England","Midfield","Central Midfield",2025,"Manchester City"
+1287024,"Archie Traynor",191,"2008-06-09 00:00:00","Scotland","Midfield","Central Midfield",2025,"Kilmarnock FC"
+1289645,"Charlie Dewar",190,"2007-03-12 00:00:00","England","Defender","Centre-Back",2025,"Dundee United FC"
+1294399,"Marli Salmon",187,"2009-08-29 00:00:00","England","Defender","Centre-Back",2025,"Arsenal FC"
+1297889,"Harry Welsh",183,"2008-03-06 00:00:00","Scotland","Attack","Left Winger",2025,"Dundee United FC"
+1298557,"Ashley Hay",181,"2003-07-10 00:00:00","England","Attack","Centre-Forward",2025,"Dundee FC"
+1303354,"Tye Hall",183,"2007-10-01 00:00:00","England","Midfield","Central Midfield",2025,"Tottenham Hotspur"
+1336100,"Mathis Eboué",178,"2009-02-27 00:00:00","England","Attack","Left Winger",2025,"Chelsea FC"
+1340428,"Will Wright",190,"2008-01-01 00:00:00","England","Attack","Centre-Forward",2025,"Liverpool FC"
+1348941,"Joél Drakes-Thomas",180,"2009-06-09 00:00:00","England","Attack","Right Winger",2025,"Crystal Palace"
+1360186,"Barney Stewart",188,"2004-04-07 00:00:00","Scotland","Attack","Centre-Forward",2025,"Falkirk FC"
+1418336,"Charley Oosenbrugh",184,"2009-06-23 00:00:00","Scotland","Defender","Centre-Back",2025,"Dundee FC"
+1420858,"Thomas Falconer",184,"2008-07-01 00:00:00","Scotland","Defender","Left-Back",2025,"St. Mirren FC"
