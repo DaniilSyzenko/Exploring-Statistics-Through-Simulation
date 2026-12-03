@@ -17,9 +17,10 @@ active_players <- british_players[british_players$last_season == 2025, ]
 
 nrow(active_players) # 824 rows
 
-# Finally remove all rows with missing heights
-no_missing <- active_players[!is.na(active_players$height), ]
+# Finally remove all rows with missing heights and dates of birth
+no_missing <- active_players[!is.na(active_players$height) & !is.na(active_players$date_of_birth), ]
 nrow(no_missing) # 699 rows
+
 
 # Remove impossible height values 
 LOWER <- 100
@@ -27,7 +28,7 @@ UPPER <- 300
 final_data <- no_missing[no_missing$height >= LOWER & no_missing$height <= UPPER, ]
 
 keep <- c("player_id", "name", "height_in_cm", "date_of_birth",
-          "country_of_citizenship", "position", "sub_position", "last_season")
+          "country_of_citizenship", "position", "sub_position", "last_season", "club_name")
 final_data <- final_data[, keep]
 
 nrow(final_data) # 698 rows

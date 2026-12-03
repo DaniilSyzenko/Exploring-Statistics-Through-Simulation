@@ -31,7 +31,7 @@ mean0 <- players_w1*mean1 + players_w2*mean2 # weighted average male height, ? c
 deviation0 <- sqrt(players_w1*(deviation1^2 + mean1^2) + players_w2*(deviation2^2 + mean2^2) - mean0^2) # weighted sd, ? cm
 
 # z-test
-se0 <- deviation0 / sqrt(n) # standard error of the mean under H0
+se0 <- deviation0 / sqrt(players_n) # standard error of the mean under H0
 z_score <- (players_mean0 - mean0) / se0 # observed statistic
 p_z <- 2 * pnorm(-abs(z_score)) # two-tailed p-value (avoids rounding to 0)
 ci <- c(players_mean0 - qnorm(0.975) * se0, players_mean0 + qnorm(0.975) * se0) # 95% confidence interval
