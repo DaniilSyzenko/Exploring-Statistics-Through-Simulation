@@ -73,12 +73,26 @@ cat("Monte Carlo standard error:", mc_se, "\n")
 png("q3Hist_OneTeam.png", width = 600, height = 400)
 h <- hist(y_results, breaks = 60, plot = FALSE) # create histogram object
 bar_colours <- ifelse(h$mids <= low_extreme | h$mids >= high_extreme, "red", "grey") # decide which columns are extreme and assign colour accordingly
-plot(h, col = bar_colours, main = "Histogram of Y",
-     xlab = "Average UK male height in a football team",
+plot(h, col = bar_colours,
+     main = paste0("One team: simulated sampling distribution (n = ", players_n, ", M = ", num_iters, ")"),
+     xlab = "Mean height of a squad under H0 (cm)",
      ylab = "Frequency", ylim = c(0, max(h$counts) * 1.1))
 
-# legend for colours
-legend("topleft", fill = c("red", "grey"), bty = "n",
-       legend = c(paste0("Extreme (Y <= ", round(low_extreme, 2), " or Y >= ", round(high_extreme, 2), ")"), "Not extreme"))
+# normal distribution N(mean0, se0^2), scaled from density to counts to match the histogram
+x_grid <- seq(min(h$breaks), max(h$breaks), length.out = 500) # points across the histogram
+bin_width <- h$breaks[2] - h$breaks[1] # width of each histogram bar
+lines(x_grid, dnorm(x_grid, mean = mean0, sd = se0) * num_iters * bin_width, lwd = 2)
+
+# observed mean height of the team
+abline(v = players_mean0, col = "darkgreen", lwd = 2)
+
+# legend for colours and lines
+legend("topleft", bty = "n",
+       fill = c("red", "grey", NA, NA), border = c("black", "black", NA, NA),
+       lty = c(NA, NA, 1, 1), lwd = c(NA, NA, 2, 2), col = c(NA, NA, "black", "darkgreen"),
+       legend = c(paste0("Extreme (Y <= ", round(low_extreme, 2), " or Y >= ", round(high_extreme, 2), ")"),
+                  "Not extreme",
+                  paste0("Normal distribution, SD = ", round(se0, 2), " cm"),
+                  paste0("Observed mean = ", round(players_mean0, 2), " cm")))
 
 dev.off()
