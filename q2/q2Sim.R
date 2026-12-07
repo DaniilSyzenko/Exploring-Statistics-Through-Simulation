@@ -1,4 +1,4 @@
-players <- read.csv("cleaned_players.csv") # clean player data
+players <- read.csv("q2/dataCleaning/cleaned_players.csv") # clean player data
 players$age <- as.numeric((as.Date("2025-01-01") - as.Date(players$date_of_birth))/365.25) # add players age variable
 
 players_n <- nrow(players[players$age >= 16 & players$age < 35,]) # number of players in both age bands, 679
@@ -39,6 +39,9 @@ reject_z <- abs(z_score) > qnorm(0.975) # reject H0 if the absolute z-score is g
 cat("z =", round(z_score, 4), "  Analytic p-value:", signif(p_z, 4), "\n")
 cat("Confidence Interval: [", round(ci[1], 4), ",", round(ci[2], 4), "]\n")
 cat("Reject H0 at 5%:", reject_z, "\n")
+# z = 14.2578   Analytic p-value: 4.01e-46 
+# Confidence Interval: [ 182.0356 , 183.4312 ]
+# Reject H0 at 5%: TRUE 
 
 num_iters = 10^6 # number of test runs
 y_results <- numeric(num_iters) # 1,000,000 simulated sample means
@@ -62,6 +65,8 @@ p_value <- (1 + n_extreme) / (1 + num_iters) # proportion of simulated means at 
 mc_se <- sqrt(p_value * (1-p_value) / num_iters) # Monte Carlo standard error of the simulated p-value, 9.99e-07
 cat("Simulated p-value:", p_value, "\n")
 cat("Monte Carlo standard error:", mc_se, "\n")
+# Simulated p-value: 9.99999e-07 
+# Monte Carlo standard error: 9.99999e-07 
 
 png("q2Hist.png", width = 600, height = 400)
 h <- hist(y_results, breaks = 60, plot = FALSE) # create histogram object
