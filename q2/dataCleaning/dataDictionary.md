@@ -30,4 +30,4 @@ The second step is to keep currently active players, those whose `last_season` i
 
 The third step is to remove players with no recorded height, which leaves 699 players. We assume heights are missing at random, but this may not hold as lesser-known players may be less likely to have a height listed. This is an assumption to state in the report.
 
-The fourth step is to remove impossible heights, those outside [TBD] to [TBD] cm. A value such as 17 cm is a data entry error, not a short footballer. 
+The fourth step is to remove impossible heights, those outside 100 to 300 cm. A value such as 17 cm is a data entry error, not a short footballer. 

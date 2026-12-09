@@ -22,8 +22,8 @@ no_missing <- active_players[!is.na(active_players$height), ]
 nrow(no_missing) # 699 rows
 
 # Remove impossible height values 
-LOWER <- 100 #placeholder
-UPPER <- 300 #placeholder
+LOWER <- 100
+UPPER <- 300
 final_data <- no_missing[no_missing$height >= LOWER & no_missing$height <= UPPER, ]
 
 keep <- c("player_id", "name", "height_in_cm", "date_of_birth",
