@@ -35,13 +35,20 @@ print(p_value) # 0.057753
 # decide which columns are extreme and assign colour accordingly
 bar_colours <- ifelse(extreme, "red", "grey")
 
-png("q1Hist.png", width = 600, height = 400)
+png("q1Hist.png", width = 16, height = 6, units = "cm", res = 300, pointsize = 10)
+par(mar = c(3.2, 3.6, 0.4, 0.4), mgp = c(2.1, 0.6, 0))
 hist(y_results, breaks = seq(-0.5, n + 0.5, by = 1), col = bar_colours,
-    main = "Histogram of Y", xlab = "Number of Households with a cat", ylab = "Frequency",
-    ylim = c(0, max(counts) * 1.1))
+    main = "",
+    xlab = expression("Number of Households with a cat, " * italic(Y)),
+    ylab = "Frequency (thousands)",
+    ylim = c(0, max(counts) * 1.1), yaxt = "n")
+
+y_ticks <- pretty(c(0, max(counts)))
+axis(2, at = y_ticks, labels = y_ticks / 1000)
 
 # legend for colours
 legend("topright", fill = c("red", "grey"), bty = "n",
-    legend = c(paste0("Extreme (Y <= ", low_extreme, " or Y >= ", high_extreme, ")"), "Not extreme"))
+    legend = c(as.expression(bquote("Extreme (" * italic(Y) <= .(low_extreme) ~ "or" ~ italic(Y) >= .(high_extreme) * ")")),
+               "Not extreme"))
 
 dev.off()
