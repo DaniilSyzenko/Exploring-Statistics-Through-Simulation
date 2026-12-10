@@ -68,10 +68,11 @@ cat("Monte Carlo standard error:", mc_se, "\n")
 # Simulated p-value: 9.99999e-07 
 # Monte Carlo standard error: 9.99999e-07 
 
-png("q2Hist.png", width = 600, height = 400)
+png("q2Hist.png", width = 16, height = 6, units = "cm", res = 300, pointsize = 10)
+par(mar = c(3.2, 3.6, 0.4, 0.4), mgp = c(2.1, 0.6, 0))
 h <- hist(y_results, breaks = 60, plot = FALSE) # create histogram object
 bar_colours <- ifelse(h$mids <= low_extreme | h$mids >= high_extreme, "red", "grey") # decide which columns are extreme and assign colour accordingly
-plot(h, col = bar_colours, main = "Histogram of Y",
+plot(h, col = bar_colours, main = "",
      xlab = "Average UK male height in a football team",
      ylab = "Frequency", ylim = c(0, max(h$counts) * 1.1))
 

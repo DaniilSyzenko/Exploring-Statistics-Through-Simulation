@@ -70,11 +70,12 @@ cat("Monte Carlo standard error:", mc_se, "\n")
 # Monte Carlo standard error: 0.0002349946 
 
 
-png("q3Hist_OneTeam.png", width = 600, height = 400)
+png("q3Hist_OneTeam.png", width = 16, height = 6, units = "cm", res = 300, pointsize = 10)
+par(mar = c(3.2, 3.6, 0.4, 0.4), mgp = c(2.1, 0.6, 0))
 h <- hist(y_results, breaks = 60, plot = FALSE) # create histogram object
 bar_colours <- ifelse(h$mids <= low_extreme | h$mids >= high_extreme, "red", "grey") # decide which columns are extreme and assign colour accordingly
 plot(h, col = bar_colours,
-     main = paste0("One team: simulated sampling distribution (n = ", players_n, ", M = ", num_iters, ")"),
+     main = "",
      xlab = "Mean height of a squad under H0 (cm)",
      ylab = "Frequency", ylim = c(0, max(h$counts) * 1.1))
 
@@ -87,12 +88,15 @@ lines(x_grid, dnorm(x_grid, mean = mean0, sd = se0) * num_iters * bin_width, lwd
 abline(v = players_mean0, col = "darkgreen", lwd = 2)
 
 # legend for colours and lines
-legend("topleft", bty = "n",
+legend("topleft", bty = "n", cex = 0.9,
        fill = c("red", "grey", NA, NA), border = c("black", "black", NA, NA),
        lty = c(NA, NA, 1, 1), lwd = c(NA, NA, 2, 2), col = c(NA, NA, "black", "darkgreen"),
-       legend = c(paste0("Extreme (Y <= ", round(low_extreme, 2), " or Y >= ", round(high_extreme, 2), ")"),
-                  "Not extreme",
-                  paste0("Normal distribution, SD = ", round(se0, 2), " cm"),
-                  paste0("Observed mean = ", round(players_mean0, 2), " cm")))
+       legend = c(
+          as.expression(bquote("Extreme (" * italic(Y) <= .(round(low_extreme, 2)) ~ "or" ~ italic(Y) >= .(round(high_extreme, 2)) * ")")),
+          "Not extreme",
+          paste0("Normal distribution, SD = ", round(se0, 2), " cm"),
+          paste0("Observed mean = ", round(players_mean0, 2), " cm")
+        )
+      )
 
 dev.off()

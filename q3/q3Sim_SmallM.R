@@ -69,15 +69,16 @@ cat("Monte Carlo standard error:", mc_se, "\n")
 # Monte Carlo standard error: 0.00990099
 
 
-png("q3Hist_SmallM.png", width = 600, height = 400)
+png("q3Hist_SmallM.png", width = 16, height = 6, units = "cm", res = 300, pointsize = 10)
+par(mar = c(3.2, 3.6, 0.4, 0.4), mgp = c(2.1, 0.6, 0))
 h <- hist(y_results, breaks = 60, plot = FALSE) # create histogram object
 bar_colours <- ifelse(h$mids <= low_extreme | h$mids >= high_extreme, "red", "grey") # decide which columns are extreme and assign colour accordingly
-plot(h, col = bar_colours, main = "Histogram of Y",
+plot(h, col = bar_colours, main = "",
      xlab = "Average UK male height in a football team",
      ylab = "Frequency", ylim = c(0, max(h$counts) * 1.1))
 
 # legend for colours
-legend("topleft", fill = c("red", "grey"), bty = "n",
-       legend = c(paste0("Extreme (Y <= ", round(low_extreme, 2), " or Y >= ", round(high_extreme, 2), ")"), "Not extreme"))
+legend("topleft", fill = c("red", "grey"), bty = "n", cex = 0.85,
+       legend = c(as.expression(bquote("Extreme (" * italic(Y) <= .(round(low_extreme, 2)) ~ "or" ~ italic(Y) >= .(round(high_extreme, 2)) * ")")), "Not extreme"))
 
 dev.off()
