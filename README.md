@@ -17,3 +17,4 @@ Run the command `Rscript q2/q2Sim.R`. This reads the cleaned data from `q2/dataC
 
 ### Question 3
 
+The same as Question 2, run the commands `Rscript q3/q3Sim_OneTeam.R`, `Rscript q3/q3Sim_SmallM.R` or `Rscript q3/q3Sim_SmallM_OneTeam.R` depending on the scenario you wish to investigate. Each of these reads the cleaned data from `q3/cleaned_players.csv`. They then print the z-score, analytic p-value, confidence interval, and whether we reject H0 at a 5% significance level. Finally, it gives the simulated p-value and the Monte Carlo standard error of this scenario. Each also creates a histogram of the simulated means.
