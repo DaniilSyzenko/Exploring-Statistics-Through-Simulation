@@ -17,3 +17,6 @@ Run the command `Rscript q2/q2Sim.R`. This reads the cleaned data from `q2/dataC
 
 ### Question 3
 
+### Question 4
+
+Run the command `Rscript q4/ks_test.R`. This reads the cleaned data from `q4/cleaned_players.csv` and selects the goalkeepers and defenders. It then prints the observed two-sample Kolmogorov-Smirnov statistic `D_obs`, the number of simulated statistics at least as large as `D_obs`, and the simulated p-value with its Monte Carlo SE. It runs 10^6 permutations of the pooled heights, and hence may take several minutes to execute
