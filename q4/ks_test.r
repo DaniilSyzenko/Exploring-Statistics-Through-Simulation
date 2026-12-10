@@ -1,4 +1,4 @@
-players <- read.csv("cleaned_players.csv")
+players <- read.csv("q4/cleaned_players.csv")
 set.seed(1)
 
 gk <- players$height_in_cm[players$position == "Goalkeeper"]
@@ -15,8 +15,7 @@ get_D <- function(group1, group2) {
 }
 
 D_obs <- get_D(gk, def)
-print("D_obs = ")
-print(D_obs)
+cat("D_obs =", D_obs, "\n")
 
 M <- 1e6
 D_sim <- numeric(M)
@@ -31,6 +30,6 @@ gt_obs <- sum(D_sim >= D_obs)
 p <- (1+gt_obs) / (M+1)
 se <- sqrt(p*(1-p)/M)
 
-print(gt_obs)
-print(p)
-print(se)
+cat("gt_obs =", gt_obs, "\n")
+cat("p =", p, "\n")
+cat("se =", se, "\n")
